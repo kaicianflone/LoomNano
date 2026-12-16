@@ -2,7 +2,7 @@
 
 LoomNano is a set of three tiny, open-source transformers to run, train and take apart at home. All three use the Llama architecture and were trained from scratch. The smallest works with digits in a browser. The other two learned to predict text from Sherlock Holmes stories, one character at a time.
 
-[Try the demo](https://loomnano.kaicianflone.com/) · [Start tinkering](#start-tinkering) · [Benchmarks](#benchmarks) · [Downloads](#downloads) · [Who it helps](#who-loomnano-can-help)
+[Download the offline demo (ZIP, 42 MB)](https://github.com/kaicianflone/LoomNano/archive/refs/heads/main.zip) · [Start tinkering](#start-tinkering) · [Benchmarks](#benchmarks) · [Downloads](#downloads) · [Who it helps](#who-loomnano-can-help)
 
 ## What you can do with it
 
@@ -13,7 +13,11 @@ S40138491=   →   01134489    Sort the digits
 +40138491=   →   12504       Add 4013 and 8491
 ```
 
-Open [LoomNano](https://loomnano.kaicianflone.com/), select **Try the demo** and click **Run model**. Switch from **Sort ascending** to **Add two numbers** and run it again. Then try `99999999`. Can the model carry a digit all the way across?
+The demo runs offline in a browser. The [website](https://loomnano.kaicianflone.com/#results) has the benchmark charts.
+
+1. [Download the repository ZIP](https://github.com/kaicianflone/LoomNano/archive/refs/heads/main.zip) and extract it.
+2. Open `LoomNano-main/index.html` in a browser. Select **Try the demo** and click **Run model**.
+3. Switch from **Sort ascending** to **Add two numbers** and run it again. Then try `99999999`. Can the model carry a digit all the way across?
 
 - **[Train your own](#train-your-own)** digit model from scratch and test it on 114,597 prompts.
 - **[Use your own data](#use-your-own-data)** to try a writing prompt or adapt the text trainer for a collection of project notes.
