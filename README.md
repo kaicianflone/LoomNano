@@ -1,16 +1,41 @@
-# LoomNano v1.1
+# LoomNano
 
-**[Training guide](./training/README.md)** · [Model ZIPs](https://github.com/kaicianflone/LoomNano/releases/tag/v1.0.0) · [Benchmarks](#what-the-tests-show) · [Website](https://loomnano.kaicianflone.com/) · [Hugging Face](#hugging-face)
+LoomNano is a set of three tiny, open-source transformers to run, train and take apart at home. All three use the Llama architecture and were trained from scratch. The smallest works with digits in a browser. The other two learned to predict text from Sherlock Holmes stories, one character at a time.
 
-Give LoomNano-100K the prompt `S40138491=` and it sorts the digits into `01134489`. Change the first character to `+` and it adds 4013 and 8491 to get `12504`. You can try both in a browser with no internet connection.
+[Try the demo](https://loomnano.kaicianflone.com/) · [Start tinkering](#start-tinkering) · [Benchmarks](#benchmarks) · [Downloads](#downloads) · [Who it helps](#who-loomnano-can-help)
 
-LoomNano also includes two small transformers that predict English one character at a time. We trained all three models from scratch. They use standard Llama layers, FP32 weights and the Transformers library. A CPU is enough to run them.
+## What you can do with it
 
-## Train a model
+Give the smallest model eight digits. Change just the first character of the prompt and the same model solves a different problem.
 
-Version 1.1 adds the code we used to generate digit problems, prepare the books, train the models and run the comparisons. The three v1.0 models are unchanged.
+```text
+S40138491=   →   01134489    Sort the digits
++40138491=   →   12504       Add 4013 and 8491
+```
 
-Start with [the training guide](./training/README.md) or get the [training code ZIP](https://github.com/kaicianflone/LoomNano/releases/download/v1.1.0/LoomNano-v1.1.0-training.zip). To try a run without preparing any books, open the `training` directory in a fresh Python 3.12 environment and run the following commands.
+Open [LoomNano](https://loomnano.kaicianflone.com/), select **Try the demo** and click **Run model**. Switch from **Sort ascending** to **Add two numbers** and run it again. Then try `99999999`. Can the model carry a digit all the way across?
+
+- **[Train your own](#train-your-own)** digit model from scratch and test it on 114,597 prompts.
+- **[Use your own data](#use-your-own-data)** to try a writing prompt or adapt the text trainer for a collection of project notes.
+- **[Run it on your own board](#run-it-on-your-own-board)** and check that it gives the same answers as a laptop.
+
+## Why build models this small?
+
+When debugging an inference engine, it helps to have a small model with a known answer. LoomNano-100K has just 98,112 parameters. A missing zero in `01134489` gives a developer a specific prediction to investigate.
+
+Small models also make it easy to change something and train again. The training loop for LoomNano-1M took about 44 seconds on a single RTX 3060 Ti.
+
+One experiment gave two models the same ten Sherlock Holmes stories. Would ten times as many parameters help?
+
+With the same number of training steps, the two models scored almost identically on a story neither had seen. The larger model pulled ahead after a longer run with eight more books by Arthur Conan Doyle.
+
+## Start tinkering
+
+### Train your own
+
+Start with LoomNano-100K. The training script generates its own practice problems, so there’s no dataset to download.
+
+Open the [`training/` folder](./training/README.md) in a fresh Python 3.12 environment and run these commands.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -19,96 +44,86 @@ python train_model.py 100K --out digits
 python evaluate_digits.py digits/model --out digit-results.json
 ```
 
-For the text models, supply local copies of the listed books. The preparation script checks the editions against the training hashes. See [Training methodology](https://loomnano.kaicianflone.com/#training) for the data splits and how we selected each model.
+The trained model is in `digits/model/`. Open `digit-results.json` to see the score and any prompts it missed. For another run, choose a new output folder and results file.
 
-## Try the digit model
+### Use your own data
 
-Choose **Code → Download ZIP** on GitHub, extract the archive and open `index.html` in a browser. Click **Try the demo**, leave the eight digits in place and switch from sorting to addition. The page runs the 100K model locally. Keep the `downloads` folder beside it to use the model links.
+**Try a prompt.** Replace the opening words in the [1M Python example](https://huggingface.co/kfrancesco1/LoomNano-1M) with a line from a project log. The model continues the line without changing its weights.
 
-## Choose a model
+**Train on your own text.** The [1M trainer](./training/text/train_text.py) expects a specific edition of Sherlock Holmes. To train on project logs, adapt `corpus()` and the source checks in a copy of the trainer. Use printable ASCII and newlines. Keep whole entries together when splitting the logs into training, validation and test sets.
 
-| Model ZIP | Parameters | What it does |
-| --- | ---: | --- |
-| [LoomNano-100K](./downloads/LoomNano-100K.zip) | 98,112 | Sorts, copies or reverses eight digits, or adds or subtracts two four-digit numbers |
-| [LoomNano-1M](./downloads/LoomNano-1M.zip) | 1,057,120 | Predicts the next character after training on ten Sherlock Holmes stories |
-| [LoomNano-10M](./downloads/LoomNano-10M.zip) | 10,034,304 | Learns the same task with eight more works by Arthur Conan Doyle |
+Run the adapted trainer directly. The standard 1M command runs a separate [book check](./training/prepare_books.py) before training starts.
 
-Each download includes the checkpoint, tokenizer and model card.
+### Run it on your own board
 
-## What the tests show
+**Try the offline demo first.** On a board with a desktop browser, download the repository using **Code → Download ZIP**. Extract the archive, open `index.html`, select **Try the demo** and click **Run model**. Sorting `40138491` should return `01134489`.
 
-**Digits.** The 100K model got all 114,597 test prompts right, including when to stop. The suite includes long carries, borrows and difficult sorts. It covers a sample of the possible inputs. Other training runs made mistakes.
+**Run your own model.** The browser demo uses the bundled weights. To try a model trained at home, copy the entire `digits/model/` folder to a Linux board that supports the [required packages](./training/requirements.txt). Install the dependencies and run the [100K Python example](https://huggingface.co/kfrancesco1/LoomNano-100K) from that folder. Use `from_pretrained(".")` for both the tokenizer and the model.
 
-**Text.** We tested each model on two sets of 53,030 target characters each. One covers “The Copper Beeches,” a Sherlock Holmes story we held out of training. The other samples 415 excerpts from the WikiText-2 test set. We reset the context after at most 128 target characters. A lower score in bits per character (BPC) means the model gave the observed text more probability.
+The release lists no verified boards. Microcontrollers and FPGAs need a separate port.
 
-### How does LoomNano compare at 10M parameters?
+## Benchmarks
 
-The recurrent model (GRU) scored best on Holmes. The GPT-style transformer edged out LoomNano on WikiText by about 0.004 BPC. We ran each model once, so we don’t know whether that small gap would persist with another seed.
+### How close does LoomNano get to larger models?
 
-| Model | Parameters | Holmes BPC ↓ | WikiText sample BPC ↓ |
+GPT-2 has about **12 times as many parameters** as LoomNano-10M. On Sherlock Holmes, GPT-2 led by **0.11 bits per character**. On Wikipedia excerpts, that lead grew to **1.54**.
+
+**Lower is better.** A model that predicts the text well needs fewer bits to describe each character.
+
+| Model | Parameters | Sherlock Holmes ↓ | WikiText-2 sample ↓ |
 | --- | ---: | ---: | ---: |
-| LoomNano-10M | 10,034,304 | 1.6283 | 3.3096 |
-| GPT-style transformer | 10,034,496 | 1.6156 | **3.3057** |
-| Parallel rotary transformer | 10,132,992 | 1.6532 | 3.3351 |
-| Two-layer GRU | 10,032,687 | **1.5850** | 3.3604 |
+| **LoomNano-1M** | 1.1M | 1.9837 | 3.8611 |
+| **LoomNano-10M** | 10.0M | 1.6283 | 3.3096 |
+| GPT-2 | 124M | 1.5155 | 1.7691 |
+| SmolLM2-135M | 135M | **1.4485** | 1.7177 |
+| Qwen2.5-0.5B | 494M | 1.5681 | **1.6842** |
 
-We trained all four from scratch on the same nine Doyle works. They saw the same batches in the same order for 5,200 updates, with the same learning rate schedule. We chose each checkpoint on a separate validation story. The architectures can use different amounts of compute per update.
+### Why these tests?
 
-### What changed when we added more books?
+“The Copper Beeches” gave LoomNano a new story by a familiar author. The 415 Wikipedia excerpts changed both the subject and the writing style. All three larger models led on both tests, with a much wider gap on Wikipedia.
 
-With ten stories and 2,200 updates, the 10M model scored slightly worse than the 1M model on Holmes. The 10M model we released trained longer on more text. That run improved the score to 1.6283. The experiment leaves open how much the extra text and extra training each helped.
+Each test covered 53,030 characters in short passages. The models use different tokenizers, and their training histories matter when reading the scores.
 
-| Training run | Training characters | Updates | Selected step | Loop time | Holmes BPC ↓ |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| LoomNano-1M | 457,397 | 2,200 | 1,300 | 43.61 s | 1.9837 |
-| 10M on the same ten stories | 457,397 | 2,200 | 600 | 66.75 s | 1.9904 |
-| LoomNano-10M | 3,429,203 | 5,200 | 4,300 | 161.67 s | 1.6283 |
+[Explore the charts](https://loomnano.kaicianflone.com/#results) · [See all six models and raw scores](./training/published.json) · [Repeat the comparison](./training/README.md#compare-predictions)
 
-The original runs used one RTX 3060 Ti. Times cover the full training loop through the last validation check, including earlier checkpoint saves. They exclude setup, final testing and export. The 1M and 10M runs used different learning rates.
+### What makes LoomNano a glass box?
 
-### How do the downloadable models compare with other checkpoints?
+Did LoomNano train on “The Copper Beeches”? **No, and the split is easy to check.** The first ten stories in *The Adventures of Sherlock Holmes* went into training. The eleventh helped select the checkpoint. The twelfth, “The Copper Beeches,” was reserved for testing.
 
-| Model | Parameters | Holmes BPC ↓ | WikiText sample BPC ↓ |
-| --- | ---: | ---: | ---: |
-| LoomNano-1M | 1,057,120 | 1.9837 | 3.8611 |
-| GRU-1M | 1,055,565 | 1.8862 | 3.7532 |
-| LoomNano-10M | 10,034,304 | 1.6283 | 3.3096 |
-| GPT-2 | 124,439,808 | 1.5155 | 1.7691 |
-| SmolLM2-135M | 134,515,008 | **1.4485** | 1.7177 |
-| Qwen2.5-0.5B | 494,032,768 | 1.5681 | **1.6842** |
+Both text models trained entirely on Arthur Conan Doyle works in the US public domain. The [source list](./training/sources.json) identifies the Project Gutenberg editions and their checksums. With those books, the [training code](./training/README.md#prepare-the-books) lets anyone check the split, train from scratch and rerun the comparison.
 
-GRU-1M beat LoomNano-1M on both tests with the same ten stories and update count. The GRU trained in FP32 and the transformer used BF16 autocast.
+The larger models also have public weights and training documentation. OpenAI described [GPT-2’s WebText corpus](https://huggingface.co/openai-community/gpt2#training-data) without releasing it. [Qwen2.5’s technical report](https://arxiv.org/html/2412.15115v1#S3) explains how the team filtered data without listing every document. [SmolLM2-135M](https://huggingface.co/HuggingFaceTB/SmolLM2-135M) names several datasets in its training mix. Those descriptions alone can’t settle whether a particular test passage appeared in training.
 
-The three larger models use different tokenizers and may have seen these passages during pretraining. Their scores give context for these short tests. Open **Benchmarks** in the offline demo for the original six-model comparison and a CSV with model revisions. Neither LoomNano text model is tuned for conversation.
+### What happens at the same size?
 
-## Run the 100K model in Python
+Four models with about 10 million parameters each trained on the same passages in the same order. A two-layer GRU scored best on Holmes. A GPT-style transformer narrowly led on WikiText-2. Each model ran once, so a second run could change the ranking.
 
-Extract the [100K ZIP](./downloads/LoomNano-100K.zip) into its own folder. In a Python 3.12 virtual environment, run `python -m pip install -r requirements.txt` from that folder. Then run the example there. Once the dependencies are installed, inference works offline.
+[Run the four-model experiment](./training/README.md#train-four-models-near-10m-parameters)
 
-```python
-from transformers import AutoModelForCausalLM, AutoTokenizer
+### How did the digit model do?
 
-tokenizer = AutoTokenizer.from_pretrained(".", trust_remote_code=False)
-model = AutoModelForCausalLM.from_pretrained(".", trust_remote_code=False).eval()
-inputs = tokenizer("S40138491=", return_tensors="pt")
-tokens = model.generate(**inputs, do_sample=False, max_new_tokens=9)
-print(tokenizer.decode(tokens[0, inputs.input_ids.shape[1]:], skip_special_tokens=True))
-```
+LoomNano-100K got **114,597 out of 114,597** test prompts right, including when to stop. The tests included long carries, borrows and tricky sorting problems. They cover a sample of possible inputs. Other training runs made mistakes.
 
-The output should be `01134489`. Each ZIP contains a model card with more examples, training sources and limitations. To check a download, compare its SHA-256 with the value in the model details on the offline page. The `SHA256SUMS` file inside each ZIP lists the hashes of the extracted files.
+## Downloads
 
-## Website
+All three models run on a CPU. Each ZIP includes FP32 weights in SafeTensors format, a tokenizer and a model card with a Python example. After installing the dependencies, the models run offline with Hugging Face Transformers.
 
-[Compare the models online](https://loomnano.kaicianflone.com/). Open a model’s details to visit its Hugging Face page, or switch between Sherlock Holmes and WikiText-2 to see how the rankings change.
+| Model ZIP | What it does | Hugging Face |
+| --- | --- | --- |
+| [100K](./downloads/LoomNano-100K.zip) | Sorts, reverses or copies eight digits. Adds or subtracts two four-digit numbers. | [100K model card](https://huggingface.co/kfrancesco1/LoomNano-100K) |
+| [1M](./downloads/LoomNano-1M.zip) | Predicts the next character after training on ten Sherlock Holmes stories. | [1M model card](https://huggingface.co/kfrancesco1/LoomNano-1M) |
+| [10M](./downloads/LoomNano-10M.zip) | Predicts the next character after a longer run with eight more books by Arthur Conan Doyle. | [10M model card](https://huggingface.co/kfrancesco1/LoomNano-10M) |
 
-## Hugging Face
+Both text models continue short passages one character at a time. Neither is a chatbot.
 
-[**LoomNano-100K**](https://huggingface.co/kfrancesco1/LoomNano-100K) · [**LoomNano-1M**](https://huggingface.co/kfrancesco1/LoomNano-1M) · [**LoomNano-10M**](https://huggingface.co/kfrancesco1/LoomNano-10M)
+## Who LoomNano can help
 
-Each model page includes a Python example, training sources and test results. The files match the [v1.0 ZIPs](#choose-a-model).
+- **Inference runtime and compiler developers** can run the same digit prompt through two implementations and compare the output one token at a time. Check the leading zero in `01134489` and where generation stops.
+- **Quantization researchers** can start with the FP32 weights, reduce the precision and count how many digit answers change. The text models offer a second check through bits per character.
+- **Hardware designers and chip simulator developers** can trace a single prediction through a small Llama model and compare intermediate values with a CPU run.
+- **Teachers and students** can open the digit demo offline, change one character in a prompt and follow the [training code](./training/data.py) to see how the examples were made.
+- **Anyone experimenting with character-level language models** can load the 1M and 10M checkpoints, give both the same opening line and compare the continuations without training a baseline first.
 
-## Sources and license
+[Full training guide](./training/README.md) · [Book sources](./training/sources.json) · [Credits and third-party terms](./training/README.md#license-and-acknowledgments)
 
-The text model cards link to the Project Gutenberg editions used for training. We used [WikiText-2](https://huggingface.co/datasets/Salesforce/wikitext) only for evaluation. The downloads exclude the source books, evaluation passages and third-party models.
-
-The original training and evaluation code, LoomNano weights, tokenizers, browser demo and documentation are available under the [Apache License 2.0](./LICENSE). Separately supplied datasets, external models and dependencies retain their own terms. See [credits and license details](./training/README.md#license-and-acknowledgments).
+The original code, models and demo are available under [Apache 2.0](./LICENSE).
