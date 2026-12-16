@@ -1,6 +1,6 @@
 # LoomNano v1.0
 
-**[Download v1.0](https://github.com/kaicianflone/LoomNano/releases/tag/v1.0.0)** · [Website (coming soon)](#website) · [Hugging Face (coming soon)](#hugging-face)
+**[Download v1.0](https://github.com/kaicianflone/LoomNano/releases/tag/v1.0.0)** · [Benchmarks](#what-the-tests-show) · [Website (coming soon)](#website) · [Hugging Face (coming soon)](#hugging-face)
 
 Give LoomNano-100K the prompt `S40138491=` and it sorts the digits into `01134489`. Change the first character to `+` and it adds 4013 and 8491 to get `12504`. You can try both in a browser with no internet connection.
 
@@ -24,9 +24,47 @@ Each download includes the checkpoint, tokenizer and model card.
 
 **Digits.** The 100K model got all 114,597 test prompts right, including when to stop. The suite includes long carries, borrows and difficult sorts. It covers a sample of the possible inputs. Other training runs made mistakes.
 
-**Text.** We held back “The Copper Beeches” and asked both models to predict the same 53,030 characters. The 1M model scored 1.9837 bits per character and the 10M model scored 1.6283. Lower scores mean the model assigned more probability to the actual text. The 10M model also trained longer on more books, so this comparison cannot isolate the effect of size.
+**Text.** We tested each model on two sets of 53,030 target characters each. One covers “The Copper Beeches,” a Sherlock Holmes story we held out of training. The other samples 415 excerpts from the WikiText-2 test set. We reset the context after at most 128 target characters. A lower score in bits per character (BPC) means the model gave the observed text more probability.
 
-Open **Benchmarks** in the offline page to compare the text models with a GRU, GPT-2, SmolLM2-135M and Qwen2.5-0.5B. Switch between Sherlock Holmes and WikiText-2 to see how the rankings change. The CSV includes the counts and model revisions. These short tests measure prediction on specific passages. Neither LoomNano text model is tuned for conversation.
+### How does LoomNano compare at 10M parameters?
+
+The recurrent model (GRU) scored best on Holmes. The GPT-style transformer edged out LoomNano on WikiText by about 0.004 BPC. We ran each model once, so we don’t know whether that small gap would persist with another seed.
+
+| Model | Parameters | Holmes BPC ↓ | WikiText sample BPC ↓ |
+| --- | ---: | ---: | ---: |
+| LoomNano-10M | 10,034,304 | 1.6283 | 3.3096 |
+| GPT-style transformer | 10,034,496 | 1.6156 | **3.3057** |
+| Parallel rotary transformer | 10,132,992 | 1.6532 | 3.3351 |
+| Two-layer GRU | 10,032,687 | **1.5850** | 3.3604 |
+
+We trained all four from scratch on the same nine Doyle works. They saw the same batches in the same order for 5,200 updates, with the same learning rate schedule. We chose each checkpoint on a separate validation story. The architectures can use different amounts of compute per update.
+
+### What changed when we added more books?
+
+With ten stories and 2,200 updates, the 10M model scored slightly worse than the 1M model on Holmes. The 10M model we released trained longer on more text. That run improved the score to 1.6283. The experiment leaves open how much the extra text and extra training each helped.
+
+| Training run | Training characters | Updates | Selected step | Loop time | Holmes BPC ↓ |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| LoomNano-1M | 457,397 | 2,200 | 1,300 | 43.61 s | 1.9837 |
+| 10M on the same ten stories | 457,397 | 2,200 | 600 | 66.75 s | 1.9904 |
+| LoomNano-10M | 3,429,203 | 5,200 | 4,300 | 161.67 s | 1.6283 |
+
+The original runs used one RTX 3060 Ti. Times cover the full training loop through the last validation check, including earlier checkpoint saves. They exclude setup, final testing and export. The 1M and 10M runs used different learning rates.
+
+### How do the downloadable models compare with other checkpoints?
+
+| Model | Parameters | Holmes BPC ↓ | WikiText sample BPC ↓ |
+| --- | ---: | ---: | ---: |
+| LoomNano-1M | 1,057,120 | 1.9837 | 3.8611 |
+| GRU-1M | 1,055,565 | 1.8862 | 3.7532 |
+| LoomNano-10M | 10,034,304 | 1.6283 | 3.3096 |
+| GPT-2 | 124,439,808 | 1.5155 | 1.7691 |
+| SmolLM2-135M | 134,515,008 | **1.4485** | 1.7177 |
+| Qwen2.5-0.5B | 494,032,768 | 1.5681 | **1.6842** |
+
+GRU-1M beat LoomNano-1M on both tests with the same ten stories and update count. The GRU trained in FP32 and the transformer used BF16 autocast.
+
+The three larger models use different tokenizers and may have seen these passages during pretraining. Their scores give context for these short tests. Open **Benchmarks** in the offline demo for the original six-model comparison and a CSV with model revisions. Neither LoomNano text model is tuned for conversation.
 
 ## Run the 100K model in Python
 
