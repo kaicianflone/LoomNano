@@ -1,6 +1,6 @@
 # LoomNano v1.0
 
-**[Download v1.0](https://github.com/kaicianflone/LoomNano/releases/tag/v1.0.0)** · [Benchmarks](#what-the-tests-show) · [Website (coming soon)](#website) · [Hugging Face (coming soon)](#hugging-face)
+**[Download v1.0](https://github.com/kaicianflone/LoomNano/releases/tag/v1.0.0)** · [Benchmarks](#what-the-tests-show) · [Website](https://loomnano.kaicianflone.com/) · [Hugging Face](#hugging-face)
 
 Give LoomNano-100K the prompt `S40138491=` and it sorts the digits into `01134489`. Change the first character to `+` and it adds 4013 and 8491 to get `12504`. You can try both in a browser with no internet connection.
 
@@ -84,11 +84,13 @@ The output should be `01134489`. Each ZIP contains a model card with more exampl
 
 ## Website
 
-The interactive benchmark comparison is coming soon to `loomnano.kaicianflone.com`. You can [explore the same results offline](#try-the-digit-model) today.
+[Compare the models online](https://loomnano.kaicianflone.com/). Open a model’s details to visit its Hugging Face page, or switch between Sherlock Holmes and WikiText-2 to see how the rankings change.
 
 ## Hugging Face
 
-Model pages for LoomNano-100K, LoomNano-1M and LoomNano-10M are coming soon. In the meantime, [choose a model ZIP](#choose-a-model) to get the weights, tokenizer and model card.
+[**LoomNano-100K**](https://huggingface.co/kfrancesco1/LoomNano-100K) · [**LoomNano-1M**](https://huggingface.co/kfrancesco1/LoomNano-1M) · [**LoomNano-10M**](https://huggingface.co/kfrancesco1/LoomNano-10M)
+
+Each model page includes a Python example, training sources and test results. The files match the [v1.0 ZIPs](#choose-a-model).
 
 ## Sources and license
 
