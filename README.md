@@ -1,5 +1,7 @@
 # LoomNano v1.0
 
+**[Download v1.0](https://github.com/kaicianflone/LoomNano/releases/tag/v1.0.0)** · [Website (coming soon)](#website) · [Hugging Face (coming soon)](#hugging-face)
+
 Give LoomNano-100K the prompt `S40138491=` and it sorts the digits into `01134489`. Change the first character to `+` and it adds 4013 and 8491 to get `12504`. You can try both in a browser with no internet connection.
 
 LoomNano also includes two small transformers that predict English one character at a time. We trained all three models from scratch. They use standard Llama layers, FP32 weights and the Transformers library. A CPU is enough to run them.
@@ -41,6 +43,14 @@ print(tokenizer.decode(tokens[0, inputs.input_ids.shape[1]:], skip_special_token
 ```
 
 The output should be `01134489`. Each ZIP contains a model card with more examples, training sources and limitations. To check a download, compare its SHA-256 with the value in the model details on the offline page. The `SHA256SUMS` file inside each ZIP lists the hashes of the extracted files.
+
+## Website
+
+The interactive benchmark comparison is coming soon to `loomnano.kaicianflone.com`. You can [explore the same results offline](#try-the-digit-model) today.
+
+## Hugging Face
+
+Model pages for LoomNano-100K, LoomNano-1M and LoomNano-10M are coming soon. In the meantime, [choose a model ZIP](#choose-a-model) to get the weights, tokenizer and model card.
 
 ## Sources and license
 
