@@ -2,7 +2,7 @@
 
 LoomNano is a set of three tiny, open-source transformers to run, train and take apart at home. All three use the Llama architecture and were trained from scratch. The smallest works with digits in a browser. The other two learned to predict text from Sherlock Holmes stories, one character at a time.
 
-[Download the offline demo (ZIP, 42 MB)](https://github.com/kaicianflone/LoomNano/archive/refs/heads/main.zip) · [Start tinkering](#start-tinkering) · [Benchmarks](#benchmarks) · [Downloads](#downloads) · [Who it helps](#who-loomnano-can-help)
+[Website](https://loomnano.kaicianflone.com/) · [Download the offline demo (ZIP, 42 MB)](https://github.com/kaicianflone/LoomNano/archive/refs/heads/main.zip) · [Start tinkering](#start-tinkering) · [Benchmarks](#benchmarks) · [Downloads](#downloads) · [Who it helps](#who-loomnano-can-help)
 
 ## What you can do with it
 
