@@ -1,10 +1,25 @@
-# LoomNano v1.0
+# LoomNano v1.1
 
-**[Download v1.0](https://github.com/kaicianflone/LoomNano/releases/tag/v1.0.0)** · [Benchmarks](#what-the-tests-show) · [Website](https://loomnano.kaicianflone.com/) · [Hugging Face](#hugging-face)
+**[Training guide](./training/README.md)** · [Model ZIPs](https://github.com/kaicianflone/LoomNano/releases/tag/v1.0.0) · [Benchmarks](#what-the-tests-show) · [Website](https://loomnano.kaicianflone.com/) · [Hugging Face](#hugging-face)
 
 Give LoomNano-100K the prompt `S40138491=` and it sorts the digits into `01134489`. Change the first character to `+` and it adds 4013 and 8491 to get `12504`. You can try both in a browser with no internet connection.
 
 LoomNano also includes two small transformers that predict English one character at a time. We trained all three models from scratch. They use standard Llama layers, FP32 weights and the Transformers library. A CPU is enough to run them.
+
+## Train a model
+
+Version 1.1 adds the code we used to generate digit problems, prepare the books, train the models and run the comparisons. The three v1.0 models are unchanged.
+
+Start with [the training guide](./training/README.md) or get the [training code ZIP](https://github.com/kaicianflone/LoomNano/releases/download/v1.1.0/LoomNano-v1.1.0-training.zip). To try a run without preparing any books, open the `training` directory in a fresh Python 3.12 environment and run the following commands.
+
+```sh
+python -m pip install -r requirements.txt
+python -m unittest -v test_checks
+python train_model.py 100K --out digits
+python evaluate_digits.py digits/model --out digit-results.json
+```
+
+For the text models, supply local copies of the listed books. The preparation script checks the editions against the training hashes. See [Training methodology](https://loomnano.kaicianflone.com/#training) for the data splits and how we selected each model.
 
 ## Try the digit model
 
@@ -96,4 +111,4 @@ Each model page includes a Python example, training sources and test results. Th
 
 The text model cards link to the Project Gutenberg editions used for training. We used [WikiText-2](https://huggingface.co/datasets/Salesforce/wikitext) only for evaluation. The downloads exclude the source books, evaluation passages and third-party models.
 
-The weights, tokenizers, browser demo and documentation are available under the [Apache License 2.0](./LICENSE).
+The original training and evaluation code, LoomNano weights, tokenizers, browser demo and documentation are available under the [Apache License 2.0](./LICENSE). Separately supplied datasets, external models and dependencies retain their own terms. See [credits and license details](./training/README.md#license-and-acknowledgments).

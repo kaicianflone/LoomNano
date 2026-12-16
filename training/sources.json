@@ -1,0 +1,80 @@
+{
+  "url": "https://www.gutenberg.org/cache/epub/1661/pg1661.txt",
+  "raw_sha256": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+  "splits": [
+    {
+      "characters": 457397,
+      "sha256": "d591ecda553580737e22f3101db9a80829f362e74dcfafe04efe5d22ae939ef0"
+    },
+    {
+      "characters": 50962,
+      "sha256": "046c347a812ec5eb2b52abb04e29ecd0cc6a923cc0b705b4fd2557a7501715a9"
+    },
+    {
+      "characters": 53031,
+      "sha256": "04b565ff50773f3db63f7c1ea38f2e0c81e76f78eee3ed5a36344fd28a48cf9d"
+    }
+  ],
+  "extra": {
+    "books": {
+      "244": {
+        "title": "A Study in Scarlet",
+        "characters": 239418,
+        "url": "https://www.gutenberg.org/cache/epub/244/pg244.txt",
+        "raw_sha256": "8bbec71f9fa9c2acc9afe9be70560ca5f65c1bc95ef5af8252e9097f8d012497",
+        "normalized_sha256": "2ed0bd69496a69b0b9ca40a8b35be78b363f014105e63d70848046927cf20bc1"
+      },
+      "2097": {
+        "title": "The Sign of the Four",
+        "characters": 232157,
+        "url": "https://www.gutenberg.org/cache/epub/2097/pg2097.txt",
+        "raw_sha256": "4cdea89cf6cd2567a556d0e6901edb89949dd79e200dbaf4ced4cabf1d5d2c26",
+        "normalized_sha256": "3562f382aed15e63d7dca5cf413136a81ae2617629d39c65056ac7ba4c28af4b"
+      },
+      "2852": {
+        "title": "The Hound of the Baskervilles",
+        "characters": 318559,
+        "url": "https://www.gutenberg.org/cache/epub/2852/pg2852.txt",
+        "raw_sha256": "aea75dfb3977a0a0222f838593c45dfbcb1af9fbb7bf5b60b1f13d5e452cbcf7",
+        "normalized_sha256": "868df36b78ddfecab7089ae456806174c42f3c7fb2ad4ac85b71062b5f06d30e"
+      },
+      "3289": {
+        "title": "The Valley of Fear",
+        "characters": 313741,
+        "url": "https://www.gutenberg.org/cache/epub/3289/pg3289.txt",
+        "raw_sha256": "380bfdbf3ab3b2a9e1e059a17de187929f3ac91629225daa093d01b6cb348d48",
+        "normalized_sha256": "d84a011430e235e5fd19ea46b758ca4de3a88b956eb37a84efd2fc1c9c11647e"
+      },
+      "834": {
+        "title": "The Memoirs of Sherlock Holmes",
+        "characters": 514999,
+        "url": "https://www.gutenberg.org/cache/epub/834/pg834.txt",
+        "raw_sha256": "509da3f8bbdc6c3857073e74911f628eef8fea557fcb5bca9e1713c846e43ec3",
+        "normalized_sha256": "4e93aee72da884b5eda3edc5a5007e7265b98a1a34fedeb448f2a54c3b4c375a"
+      },
+      "108": {
+        "title": "The Return of Sherlock Holmes",
+        "characters": 609229,
+        "url": "https://www.gutenberg.org/cache/epub/108/pg108.txt",
+        "raw_sha256": "8c4de14b3a1952417eca4673fcb1b8aa8f946f8a4164f10ec761368af34d5e5a",
+        "normalized_sha256": "02d1f676086b8aa354da77c36299fa897204d0253986b9c2ad603d68ed1c15e5"
+      },
+      "2350": {
+        "title": "His Last Bow",
+        "characters": 323981,
+        "url": "https://www.gutenberg.org/cache/epub/2350/pg2350.txt",
+        "raw_sha256": "b1afb9459790ed4601453097d5c9bcece0b84f0dbe93a9a34510a9acb844f53f",
+        "normalized_sha256": "9922f36b67f02c118571130b6c017916ae9254701ad51fc5be3c1ac619d3d8ba"
+      },
+      "139": {
+        "title": "The Lost World",
+        "characters": 419708,
+        "url": "https://www.gutenberg.org/cache/epub/139/pg139.txt",
+        "raw_sha256": "9fa6ee046745c09b5077f68c232f210ac672196d27e25b1aca13dbc643805c65",
+        "normalized_sha256": "e1262052dc829095b59e450b98891b470bc38645795118851c5ac5b9639a7710"
+      }
+    },
+    "characters": 2971806,
+    "heldout_matches_80": 0
+  }
+}

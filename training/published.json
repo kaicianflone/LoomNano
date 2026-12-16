@@ -1,0 +1,202 @@
+{
+  "sets": {
+    "holmes": {
+      "windows": 415,
+      "targets": 53030,
+      "sha256": "8f8b59d8d30082fff98ffcbd59627ff62c1a3eb621fb128821e2bf363db5c97d"
+    },
+    "wiki": {
+      "windows": 415,
+      "targets": 53030,
+      "sha256": "1564e354c0e0dc7818123edd3ba1252811bf28654195665a20b90a60826360e2",
+      "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "arrow_sha256": "2b8a3efac7b468cbe6432edba5f55c21e435d93873acc6727431f08d5ed328ea",
+      "ascii_size": 1284750
+    }
+  },
+  "models": [
+    {
+      "name": "LoomNano-1M",
+      "parameters": 1057120,
+      "origin": null,
+      "sha256": "5684ea38cc939d0cdddc8247df7d26f1592460c5b41dd841d3e0d2e947ed8be8",
+      "holmes": {
+        "bpc": 1.98371843044354,
+        "scored_tokens": 53030,
+        "prompts": 414,
+        "next": 257,
+        "exact8": 16,
+        "full_correct": 31476,
+        "boundary": {
+          "exact": 6,
+          "prompts": 414
+        }
+      },
+      "wiki": {
+        "bpc": 3.8610635228766235,
+        "scored_tokens": 53030,
+        "prompts": 414,
+        "next": 168,
+        "exact8": 2,
+        "full_correct": 22721,
+        "boundary": {
+          "exact": 0,
+          "prompts": 413
+        }
+      }
+    },
+    {
+      "name": "LoomNano-10M",
+      "parameters": 10034304,
+      "origin": null,
+      "sha256": "5ca9924e05ad00df9f2d332078e166a601524386601e5544459b153c460895d3",
+      "holmes": {
+        "bpc": 1.6283160954804015,
+        "scored_tokens": 53030,
+        "prompts": 414,
+        "next": 271,
+        "exact8": 19,
+        "full_correct": 34871,
+        "boundary": {
+          "exact": 13,
+          "prompts": 414
+        }
+      },
+      "wiki": {
+        "bpc": 3.3096339968742514,
+        "scored_tokens": 53030,
+        "prompts": 414,
+        "next": 201,
+        "exact8": 6,
+        "full_correct": 26050,
+        "boundary": {
+          "exact": 1,
+          "prompts": 413
+        }
+      }
+    },
+    {
+      "name": "GPT-2",
+      "parameters": 124439808,
+      "origin": [
+        "openai-community/gpt2",
+        "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+      ],
+      "sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+      "holmes": {
+        "bpc": 1.515485849557656,
+        "scored_tokens": 13221,
+        "prompts": 414,
+        "next": 95,
+        "exact8": 4,
+        "boundary": {
+          "exact": 13,
+          "prompts": 414
+        }
+      },
+      "wiki": {
+        "bpc": 1.769084259731344,
+        "scored_tokens": 12026,
+        "prompts": 414,
+        "next": 95,
+        "exact8": 9,
+        "boundary": {
+          "exact": 19,
+          "prompts": 413
+        }
+      }
+    },
+    {
+      "name": "SmolLM2-135M",
+      "parameters": 134515008,
+      "origin": [
+        "HuggingFaceTB/SmolLM2-135M",
+        "93efa2f097d58c2a74874c7e644dbc9b0cee75a2"
+      ],
+      "sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+      "holmes": {
+        "bpc": 1.4485013146505508,
+        "scored_tokens": 13286,
+        "prompts": 414,
+        "next": 104,
+        "exact8": 9,
+        "boundary": {
+          "exact": 25,
+          "prompts": 414
+        }
+      },
+      "wiki": {
+        "bpc": 1.7177148429374574,
+        "scored_tokens": 12698,
+        "prompts": 414,
+        "next": 104,
+        "exact8": 8,
+        "boundary": {
+          "exact": 15,
+          "prompts": 413
+        }
+      }
+    },
+    {
+      "name": "Qwen2.5-0.5B",
+      "parameters": 494032768,
+      "origin": [
+        "Qwen/Qwen2.5-0.5B",
+        "060db6499f32faf8b98477b0a26969ef7d8b9987"
+      ],
+      "sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+      "holmes": {
+        "bpc": 1.5681310643898814,
+        "scored_tokens": 12639,
+        "prompts": 414,
+        "next": 107,
+        "exact8": 7,
+        "boundary": {
+          "exact": 18,
+          "prompts": 414
+        }
+      },
+      "wiki": {
+        "bpc": 1.6842298427342755,
+        "scored_tokens": 12611,
+        "prompts": 414,
+        "next": 106,
+        "exact8": 9,
+        "boundary": {
+          "exact": 24,
+          "prompts": 413
+        }
+      }
+    },
+    {
+      "name": "GRU-1M",
+      "parameters": 1055565,
+      "origin": null,
+      "sha256": "3b7c45cdc28789d7dbb6f5aecd646274575960f3c1710bdf16b63ea740bdea21",
+      "holmes": {
+        "bpc": 1.8861727384648468,
+        "scored_tokens": 53030,
+        "prompts": 414,
+        "next": 251,
+        "exact8": 13,
+        "full_correct": 32075,
+        "boundary": {
+          "exact": 7,
+          "prompts": 414
+        }
+      },
+      "wiki": {
+        "bpc": 3.7531692075138094,
+        "scored_tokens": 53030,
+        "prompts": 414,
+        "next": 186,
+        "exact8": 4,
+        "full_correct": 23072,
+        "boundary": {
+          "exact": 0,
+          "prompts": 413
+        }
+      }
+    }
+  ]
+}
