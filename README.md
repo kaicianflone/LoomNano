@@ -110,6 +110,8 @@ LoomNano-100K got **114,597 out of 114,597** test prompts right, including when 
 
 ## Downloads
 
+[Packaging release v1.1.1](https://github.com/kaicianflone/LoomNano/releases/tag/v1.1.1) adds the author copyright notice to each model card. Weights, tokenizers, configuration and license text are unchanged. Verify downloads with [SHA-256 checksums](./downloads/SHA256SUMS).
+
 All three models run on a CPU. Each ZIP includes FP32 weights in SafeTensors format, a tokenizer and a model card with a Python example. After installing the dependencies, the models run offline with Hugging Face Transformers.
 
 | Model ZIP | What it does | Hugging Face |
