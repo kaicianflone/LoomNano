@@ -130,4 +130,6 @@ Both text models continue short passages one character at a time. Neither is a c
 
 [Full training guide](./training/README.md) · [Book sources](./training/sources.json) · [Credits and third-party terms](./training/README.md#license-and-acknowledgments)
 
+Copyright 2026 Kai Cianflone.
+
 The original code, models and demo are available under [Apache 2.0](./LICENSE).
