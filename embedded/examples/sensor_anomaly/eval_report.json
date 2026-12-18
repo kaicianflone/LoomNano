@@ -1,0 +1,285 @@
+{
+  "example": "B_sensor_anomaly",
+  "dataset_meta": {
+    "seed": 202602,
+    "provenance": "SYNTHETIC_TABLETOP_BENCHMARK",
+    "sample_rate_hz": 50.0,
+    "window_len": 32,
+    "stride": 8,
+    "in_dim": 3,
+    "anomaly_types": [
+      "spike",
+      "drift",
+      "flatline",
+      "pattern_shift"
+    ],
+    "norm_mean": [
+      0.01988881081342697,
+      0.02350439876317978,
+      0.9967866539955139
+    ],
+    "norm_std": [
+      0.1951582133769989,
+      0.15675729513168335,
+      0.09343791007995605
+    ],
+    "train_windows": 846,
+    "val_sessions": 18,
+    "test_sessions": 36,
+    "test_normal_duration_s": 96.0,
+    "npz_sha256": "60962244a49b03354bd64a8ec094cea01a2d917b2fdfbcdc0094df22e13c9f69"
+  },
+  "selected_seed": 101,
+  "param_count": 96131,
+  "loomnano_seeds": [
+    {
+      "seed": 101,
+      "steps": 350,
+      "train_s": 10.198,
+      "param_count": 96131,
+      "val": {
+        "auroc": 0.9867,
+        "auprc": 0.967,
+        "threshold": 0.08955,
+        "event_recall": 1.0,
+        "event_recall_count": "12/12",
+        "per_kind_recall": {
+          "spike": "3/3",
+          "drift": "3/3",
+          "flatline": "3/3",
+          "pattern_shift": "3/3"
+        },
+        "normal_fpr": 0.0,
+        "false_alarm_windows": "0/282",
+        "normal_replay_duration_s": 48.0,
+        "false_alarms_per_replay_hour": 0.0,
+        "mean_window_detection_delay_s": 0.72,
+        "duration_uncertainty_note": "Estimated from 48.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+      },
+      "test_fp32": {
+        "auroc": 0.9693,
+        "auprc": 0.9493,
+        "threshold": 0.08955,
+        "event_recall": 1.0,
+        "event_recall_count": "24/24",
+        "per_kind_recall": {
+          "spike": "6/6",
+          "drift": "6/6",
+          "flatline": "6/6",
+          "pattern_shift": "6/6"
+        },
+        "normal_fpr": 0.0,
+        "false_alarm_windows": "0/564",
+        "normal_replay_duration_s": 96.0,
+        "false_alarms_per_replay_hour": 0.0,
+        "mean_window_detection_delay_s": 0.767,
+        "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+      }
+    },
+    {
+      "seed": 202,
+      "steps": 350,
+      "train_s": 10.067,
+      "param_count": 96131,
+      "val": {
+        "auroc": 0.9825,
+        "auprc": 0.9651,
+        "threshold": 0.09151,
+        "event_recall": 1.0,
+        "event_recall_count": "12/12",
+        "per_kind_recall": {
+          "spike": "3/3",
+          "drift": "3/3",
+          "flatline": "3/3",
+          "pattern_shift": "3/3"
+        },
+        "normal_fpr": 0.0,
+        "false_alarm_windows": "0/282",
+        "normal_replay_duration_s": 48.0,
+        "false_alarms_per_replay_hour": 0.0,
+        "mean_window_detection_delay_s": 0.707,
+        "duration_uncertainty_note": "Estimated from 48.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+      },
+      "test_fp32": {
+        "auroc": 0.9838,
+        "auprc": 0.9571,
+        "threshold": 0.09151,
+        "event_recall": 1.0,
+        "event_recall_count": "24/24",
+        "per_kind_recall": {
+          "spike": "6/6",
+          "drift": "6/6",
+          "flatline": "6/6",
+          "pattern_shift": "6/6"
+        },
+        "normal_fpr": 0.0,
+        "false_alarm_windows": "0/564",
+        "normal_replay_duration_s": 96.0,
+        "false_alarms_per_replay_hour": 0.0,
+        "mean_window_detection_delay_s": 0.747,
+        "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+      }
+    },
+    {
+      "seed": 303,
+      "steps": 350,
+      "train_s": 12.99,
+      "param_count": 96131,
+      "val": {
+        "auroc": 0.9768,
+        "auprc": 0.96,
+        "threshold": 0.10112,
+        "event_recall": 1.0,
+        "event_recall_count": "12/12",
+        "per_kind_recall": {
+          "spike": "3/3",
+          "drift": "3/3",
+          "flatline": "3/3",
+          "pattern_shift": "3/3"
+        },
+        "normal_fpr": 0.0,
+        "false_alarm_windows": "0/282",
+        "normal_replay_duration_s": 48.0,
+        "false_alarms_per_replay_hour": 0.0,
+        "mean_window_detection_delay_s": 0.773,
+        "duration_uncertainty_note": "Estimated from 48.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+      },
+      "test_fp32": {
+        "auroc": 0.9627,
+        "auprc": 0.9384,
+        "threshold": 0.10112,
+        "event_recall": 1.0,
+        "event_recall_count": "24/24",
+        "per_kind_recall": {
+          "spike": "6/6",
+          "drift": "6/6",
+          "flatline": "6/6",
+          "pattern_shift": "6/6"
+        },
+        "normal_fpr": 0.0,
+        "false_alarm_windows": "0/564",
+        "normal_replay_duration_s": 96.0,
+        "false_alarms_per_replay_hour": 0.0,
+        "mean_window_detection_delay_s": 0.773,
+        "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+      }
+    }
+  ],
+  "loomnano_quantized": {
+    "int4": {
+      "blob_bytes": 56164,
+      "sha256": "fef22924e82cd93998dbbcba0a925b2f1a72d08faa7ec0b8674ed6444a41b110",
+      "calibrated_threshold": 0.09717,
+      "py_vs_c_parity_diffs": 0,
+      "test_host_c": {
+        "auroc": 0.9643,
+        "auprc": 0.9471,
+        "threshold": 0.09717,
+        "event_recall": 1.0,
+        "event_recall_count": "24/24",
+        "per_kind_recall": {
+          "spike": "6/6",
+          "drift": "6/6",
+          "flatline": "6/6",
+          "pattern_shift": "6/6"
+        },
+        "normal_fpr": 0.0,
+        "false_alarm_windows": "0/564",
+        "normal_replay_duration_s": 96.0,
+        "false_alarms_per_replay_hour": 0.0,
+        "mean_window_detection_delay_s": 0.773,
+        "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+      },
+      "max_sat_clamps": 4
+    },
+    "int8": {
+      "blob_bytes": 103780,
+      "sha256": "7e435168990fb84857b523782f7fe4dd1b9ec8ea20dd6638c654f06204e8145d",
+      "calibrated_threshold": 0.09048,
+      "py_vs_c_parity_diffs": 0,
+      "test_host_c": {
+        "auroc": 0.9665,
+        "auprc": 0.9479,
+        "threshold": 0.09048,
+        "event_recall": 1.0,
+        "event_recall_count": "24/24",
+        "per_kind_recall": {
+          "spike": "6/6",
+          "drift": "6/6",
+          "flatline": "6/6",
+          "pattern_shift": "6/6"
+        },
+        "normal_fpr": 0.0,
+        "false_alarm_windows": "0/564",
+        "normal_replay_duration_s": 96.0,
+        "false_alarms_per_replay_hour": 0.0,
+        "mean_window_detection_delay_s": 0.773,
+        "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+      },
+      "max_sat_clamps": 4
+    }
+  },
+  "baselines": {
+    "mad_stat_threshold": {
+      "auroc": 0.6245,
+      "auprc": 0.5583,
+      "threshold": 2.14548,
+      "event_recall": 0.5417,
+      "event_recall_count": "13/24",
+      "per_kind_recall": {
+        "spike": "6/6",
+        "drift": "6/6",
+        "flatline": "0/6",
+        "pattern_shift": "1/6"
+      },
+      "normal_fpr": 0.0,
+      "false_alarm_windows": "0/564",
+      "normal_replay_duration_s": 96.0,
+      "false_alarms_per_replay_hour": 0.0,
+      "mean_window_detection_delay_s": 0.726,
+      "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+    },
+    "ewma_cusum": {
+      "auroc": 0.7306,
+      "auprc": 0.5773,
+      "threshold": 2.44462,
+      "event_recall": 0.75,
+      "event_recall_count": "18/24",
+      "per_kind_recall": {
+        "spike": "6/6",
+        "drift": "6/6",
+        "flatline": "6/6",
+        "pattern_shift": "0/6"
+      },
+      "normal_fpr": 0.0,
+      "false_alarm_windows": "0/564",
+      "normal_replay_duration_s": 96.0,
+      "false_alarms_per_replay_hour": 0.0,
+      "mean_window_detection_delay_s": 1.156,
+      "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+    },
+    "compact_gru": {
+      "param_count": 115587,
+      "train_s": 14.486,
+      "test": {
+        "auroc": 0.936,
+        "auprc": 0.8967,
+        "threshold": 0.10305,
+        "event_recall": 0.9167,
+        "event_recall_count": "22/24",
+        "per_kind_recall": {
+          "spike": "6/6",
+          "drift": "6/6",
+          "flatline": "4/6",
+          "pattern_shift": "6/6"
+        },
+        "normal_fpr": 0.0018,
+        "false_alarm_windows": "1/564",
+        "normal_replay_duration_s": 96.0,
+        "false_alarms_per_replay_hour": 37.5,
+        "mean_window_detection_delay_s": 0.778,
+        "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+      }
+    }
+  }
+}

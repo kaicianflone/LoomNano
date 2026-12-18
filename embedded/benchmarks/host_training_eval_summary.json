@@ -1,0 +1,1482 @@
+{
+  "device": "cpu",
+  "torch_version": "2.6.0+cpu",
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "epochs": 35,
+  "recorded_utc": "2026-12-18T20:15:04Z",
+  "rgb": {
+    "example": "A_rgb_commands",
+    "dataset_sha256": "25916f456058af21f17f7a537a59655a3b7bf95a59bc4bf8762a973c1827f280",
+    "split_counts": {
+      "train": 3798,
+      "val": 720,
+      "test": 900,
+      "challenge": 120
+    },
+    "selected_seed": 202,
+    "selected_margin": 3.9,
+    "param_count": 100962,
+    "loomnano_seeds": [
+      {
+        "seed": 101,
+        "steps": 2100,
+        "train_s": 84.08,
+        "param_count": 100962,
+        "margin": 4.0,
+        "val": {
+          "supported_exact_match": 0.8117,
+          "supported_exact_count": "487/600",
+          "macro_f1": 0.8214,
+          "per_intent_f1": {
+            "POWER_OFF": 0.8462,
+            "POWER_ON": 0.7745,
+            "SET_COLOR": 0.8349,
+            "SET_BRIGHTNESS": 0.9516,
+            "SET_MODE": 0.9339,
+            "UNKNOWN": 0.5875
+          },
+          "unknown_rejection_rate": 0.7833,
+          "false_activation_rate": 0.2167,
+          "false_activation_count": "26/120",
+          "invalid_output_count": 0
+        },
+        "test_fp32": {
+          "supported_exact_match": 0.7213,
+          "supported_exact_count": "541/750",
+          "macro_f1": 0.7711,
+          "per_intent_f1": {
+            "POWER_OFF": 0.7069,
+            "POWER_ON": 0.6216,
+            "SET_COLOR": 0.8222,
+            "SET_BRIGHTNESS": 0.9772,
+            "SET_MODE": 0.9296,
+            "UNKNOWN": 0.5691
+          },
+          "unknown_rejection_rate": 0.92,
+          "false_activation_rate": 0.08,
+          "false_activation_count": "12/150",
+          "invalid_output_count": 0
+        },
+        "challenge_fp32": {
+          "supported_exact_match": 0.9195,
+          "supported_exact_count": "80/87",
+          "macro_f1": 0.9289,
+          "per_intent_f1": {
+            "POWER_OFF": 0.9655,
+            "POWER_ON": 0.9655,
+            "SET_COLOR": 0.9333,
+            "SET_BRIGHTNESS": 0.9143,
+            "SET_MODE": 0.9375,
+            "UNKNOWN": 0.8571
+          },
+          "unknown_rejection_rate": 0.9091,
+          "false_activation_rate": 0.0909,
+          "false_activation_count": "3/33",
+          "invalid_output_count": 0
+        }
+      },
+      {
+        "seed": 202,
+        "steps": 2100,
+        "train_s": 82.578,
+        "param_count": 100962,
+        "margin": 3.9,
+        "val": {
+          "supported_exact_match": 0.8917,
+          "supported_exact_count": "535/600",
+          "macro_f1": 0.8746,
+          "per_intent_f1": {
+            "POWER_OFF": 0.9041,
+            "POWER_ON": 0.8646,
+            "SET_COLOR": 0.8898,
+            "SET_BRIGHTNESS": 0.9831,
+            "SET_MODE": 0.917,
+            "UNKNOWN": 0.6891
+          },
+          "unknown_rejection_rate": 0.7667,
+          "false_activation_rate": 0.2333,
+          "false_activation_count": "28/120",
+          "invalid_output_count": 0
+        },
+        "test_fp32": {
+          "supported_exact_match": 0.8027,
+          "supported_exact_count": "602/750",
+          "macro_f1": 0.8333,
+          "per_intent_f1": {
+            "POWER_OFF": 0.69,
+            "POWER_ON": 0.855,
+            "SET_COLOR": 0.8698,
+            "SET_BRIGHTNESS": 0.9899,
+            "SET_MODE": 0.9286,
+            "UNKNOWN": 0.6667
+          },
+          "unknown_rejection_rate": 0.9267,
+          "false_activation_rate": 0.0733,
+          "false_activation_count": "11/150",
+          "invalid_output_count": 0
+        },
+        "challenge_fp32": {
+          "supported_exact_match": 0.9885,
+          "supported_exact_count": "86/87",
+          "macro_f1": 0.9847,
+          "per_intent_f1": {
+            "POWER_OFF": 0.9655,
+            "POWER_ON": 1.0,
+            "SET_COLOR": 1.0,
+            "SET_BRIGHTNESS": 0.973,
+            "SET_MODE": 1.0,
+            "UNKNOWN": 0.9697
+          },
+          "unknown_rejection_rate": 0.9697,
+          "false_activation_rate": 0.0303,
+          "false_activation_count": "1/33",
+          "invalid_output_count": 0
+        }
+      },
+      {
+        "seed": 303,
+        "steps": 2100,
+        "train_s": 107.135,
+        "param_count": 100962,
+        "margin": 3.8,
+        "val": {
+          "supported_exact_match": 0.8283,
+          "supported_exact_count": "497/600",
+          "macro_f1": 0.8551,
+          "per_intent_f1": {
+            "POWER_OFF": 0.806,
+            "POWER_ON": 0.8252,
+            "SET_COLOR": 0.913,
+            "SET_BRIGHTNESS": 0.9831,
+            "SET_MODE": 0.9344,
+            "UNKNOWN": 0.6687
+          },
+          "unknown_rejection_rate": 0.9,
+          "false_activation_rate": 0.1,
+          "false_activation_count": "12/120",
+          "invalid_output_count": 0
+        },
+        "test_fp32": {
+          "supported_exact_match": 0.728,
+          "supported_exact_count": "546/750",
+          "macro_f1": 0.7893,
+          "per_intent_f1": {
+            "POWER_OFF": 0.6457,
+            "POWER_ON": 0.7004,
+            "SET_COLOR": 0.8571,
+            "SET_BRIGHTNESS": 1.0,
+            "SET_MODE": 0.9021,
+            "UNKNOWN": 0.6304
+          },
+          "unknown_rejection_rate": 0.9667,
+          "false_activation_rate": 0.0333,
+          "false_activation_count": "5/150",
+          "invalid_output_count": 0
+        },
+        "challenge_fp32": {
+          "supported_exact_match": 0.9655,
+          "supported_exact_count": "84/87",
+          "macro_f1": 0.9633,
+          "per_intent_f1": {
+            "POWER_OFF": 0.9286,
+            "POWER_ON": 1.0,
+            "SET_COLOR": 0.9583,
+            "SET_BRIGHTNESS": 1.0,
+            "SET_MODE": 0.9677,
+            "UNKNOWN": 0.9254
+          },
+          "unknown_rejection_rate": 0.9394,
+          "false_activation_rate": 0.0606,
+          "false_activation_count": "2/33",
+          "invalid_output_count": 0
+        }
+      }
+    ],
+    "loomnano_quantized": {
+      "int4": {
+        "blob_bytes": 65864,
+        "sha256": "f890422711f1d352917c6a114d57dbe39e66773f43c54ff07b380ce17dbc456c",
+        "py_vs_c_parity_diffs": 0,
+        "test_host_c": {
+          "supported_exact_match": 0.8187,
+          "supported_exact_count": "614/750",
+          "macro_f1": 0.8486,
+          "per_intent_f1": {
+            "POWER_OFF": 0.75,
+            "POWER_ON": 0.8528,
+            "SET_COLOR": 0.881,
+            "SET_BRIGHTNESS": 0.9831,
+            "SET_MODE": 0.9399,
+            "UNKNOWN": 0.6847
+          },
+          "unknown_rejection_rate": 0.9267,
+          "false_activation_rate": 0.0733,
+          "false_activation_count": "11/150",
+          "invalid_output_count": 0
+        },
+        "challenge_host_c": {
+          "supported_exact_match": 0.9885,
+          "supported_exact_count": "86/87",
+          "macro_f1": 0.9869,
+          "per_intent_f1": {
+            "POWER_OFF": 1.0,
+            "POWER_ON": 1.0,
+            "SET_COLOR": 0.9787,
+            "SET_BRIGHTNESS": 0.973,
+            "SET_MODE": 1.0,
+            "UNKNOWN": 0.9697
+          },
+          "unknown_rejection_rate": 0.9697,
+          "false_activation_rate": 0.0303,
+          "false_activation_count": "1/33",
+          "invalid_output_count": 0
+        },
+        "max_sat_clamps": 0
+      },
+      "int8": {
+        "blob_bytes": 113480,
+        "sha256": "dc72e3d7f3b046d7480b9a2b8d2f450cace9d5d5fd87e925396532b6b1aeced0",
+        "py_vs_c_parity_diffs": 0,
+        "test_host_c": {
+          "supported_exact_match": 0.8013,
+          "supported_exact_count": "601/750",
+          "macro_f1": 0.8312,
+          "per_intent_f1": {
+            "POWER_OFF": 0.6842,
+            "POWER_ON": 0.855,
+            "SET_COLOR": 0.869,
+            "SET_BRIGHTNESS": 0.9866,
+            "SET_MODE": 0.9324,
+            "UNKNOWN": 0.6603
+          },
+          "unknown_rejection_rate": 0.92,
+          "false_activation_rate": 0.08,
+          "false_activation_count": "12/150",
+          "invalid_output_count": 0
+        },
+        "challenge_host_c": {
+          "supported_exact_match": 0.9885,
+          "supported_exact_count": "86/87",
+          "macro_f1": 0.9847,
+          "per_intent_f1": {
+            "POWER_OFF": 0.9655,
+            "POWER_ON": 1.0,
+            "SET_COLOR": 1.0,
+            "SET_BRIGHTNESS": 0.973,
+            "SET_MODE": 1.0,
+            "UNKNOWN": 0.9697
+          },
+          "unknown_rejection_rate": 0.9697,
+          "false_activation_rate": 0.0303,
+          "false_activation_count": "1/33",
+          "invalid_output_count": 0
+        },
+        "max_sat_clamps": 0
+      }
+    },
+    "baselines": {
+      "deterministic_grammar": {
+        "test": {
+          "supported_exact_match": 0.7853,
+          "supported_exact_count": "589/750",
+          "macro_f1": 0.8309,
+          "per_intent_f1": {
+            "POWER_OFF": 0.7603,
+            "POWER_ON": 0.6891,
+            "SET_COLOR": 0.9655,
+            "SET_BRIGHTNESS": 0.9865,
+            "SET_MODE": 0.9247,
+            "UNKNOWN": 0.6593
+          },
+          "unknown_rejection_rate": 1.0,
+          "false_activation_rate": 0.0,
+          "false_activation_count": "0/150",
+          "invalid_output_count": 0
+        },
+        "challenge": {
+          "supported_exact_match": 0.7241,
+          "supported_exact_count": "63/87",
+          "macro_f1": 0.8244,
+          "per_intent_f1": {
+            "POWER_OFF": 0.8462,
+            "POWER_ON": 0.9286,
+            "SET_COLOR": 0.6667,
+            "SET_BRIGHTNESS": 0.9714,
+            "SET_MODE": 0.8,
+            "UNKNOWN": 0.7333
+          },
+          "unknown_rejection_rate": 1.0,
+          "false_activation_rate": 0.0,
+          "false_activation_count": "0/33",
+          "invalid_output_count": 0
+        }
+      },
+      "tfidf_logreg": {
+        "train_s": 12.276,
+        "test": {
+          "supported_exact_match": 0.936,
+          "supported_exact_count": "702/750",
+          "macro_f1": 0.9253,
+          "per_intent_f1": {
+            "POWER_OFF": 0.9474,
+            "POWER_ON": 0.9933,
+            "SET_COLOR": 0.9533,
+            "SET_BRIGHTNESS": 0.9393,
+            "SET_MODE": 0.9324,
+            "UNKNOWN": 0.7864
+          },
+          "unknown_rejection_rate": 0.8467,
+          "false_activation_rate": 0.1533,
+          "false_activation_count": "23/150",
+          "invalid_output_count": 0
+        },
+        "challenge": {
+          "supported_exact_match": 0.931,
+          "supported_exact_count": "81/87",
+          "macro_f1": 0.9471,
+          "per_intent_f1": {
+            "POWER_OFF": 0.9655,
+            "POWER_ON": 1.0,
+            "SET_COLOR": 0.8837,
+            "SET_BRIGHTNESS": 0.9474,
+            "SET_MODE": 1.0,
+            "UNKNOWN": 0.8857
+          },
+          "unknown_rejection_rate": 0.9394,
+          "false_activation_rate": 0.0606,
+          "false_activation_count": "2/33",
+          "invalid_output_count": 0
+        }
+      },
+      "compact_1d_cnn": {
+        "param_count": 75010,
+        "train_s": 37.066,
+        "test": {
+          "supported_exact_match": 0.796,
+          "supported_exact_count": "597/750",
+          "macro_f1": 0.8303,
+          "per_intent_f1": {
+            "POWER_OFF": 0.8078,
+            "POWER_ON": 0.8561,
+            "SET_COLOR": 0.8393,
+            "SET_BRIGHTNESS": 0.9619,
+            "SET_MODE": 0.8889,
+            "UNKNOWN": 0.6275
+          },
+          "unknown_rejection_rate": 0.8533,
+          "false_activation_rate": 0.1467,
+          "false_activation_count": "22/150",
+          "invalid_output_count": 0
+        },
+        "challenge": {
+          "supported_exact_match": 0.9195,
+          "supported_exact_count": "80/87",
+          "macro_f1": 0.9549,
+          "per_intent_f1": {
+            "POWER_OFF": 1.0,
+            "POWER_ON": 1.0,
+            "SET_COLOR": 0.8936,
+            "SET_BRIGHTNESS": 0.9714,
+            "SET_MODE": 0.9655,
+            "UNKNOWN": 0.8986
+          },
+          "unknown_rejection_rate": 0.9394,
+          "false_activation_rate": 0.0606,
+          "false_activation_count": "2/33",
+          "invalid_output_count": 0
+        }
+      }
+    }
+  },
+  "anomaly": {
+    "example": "B_sensor_anomaly",
+    "dataset_meta": {
+      "seed": 202602,
+      "provenance": "SYNTHETIC_TABLETOP_BENCHMARK",
+      "sample_rate_hz": 50.0,
+      "window_len": 32,
+      "stride": 8,
+      "in_dim": 3,
+      "anomaly_types": [
+        "spike",
+        "drift",
+        "flatline",
+        "pattern_shift"
+      ],
+      "norm_mean": [
+        0.01988881081342697,
+        0.02350439876317978,
+        0.9967866539955139
+      ],
+      "norm_std": [
+        0.1951582133769989,
+        0.15675729513168335,
+        0.09343791007995605
+      ],
+      "train_windows": 846,
+      "val_sessions": 18,
+      "test_sessions": 36,
+      "test_normal_duration_s": 96.0,
+      "npz_sha256": "60962244a49b03354bd64a8ec094cea01a2d917b2fdfbcdc0094df22e13c9f69"
+    },
+    "selected_seed": 101,
+    "param_count": 96131,
+    "loomnano_seeds": [
+      {
+        "seed": 101,
+        "steps": 350,
+        "train_s": 10.198,
+        "param_count": 96131,
+        "val": {
+          "auroc": 0.9867,
+          "auprc": 0.967,
+          "threshold": 0.08955,
+          "event_recall": 1.0,
+          "event_recall_count": "12/12",
+          "per_kind_recall": {
+            "spike": "3/3",
+            "drift": "3/3",
+            "flatline": "3/3",
+            "pattern_shift": "3/3"
+          },
+          "normal_fpr": 0.0,
+          "false_alarm_windows": "0/282",
+          "normal_replay_duration_s": 48.0,
+          "false_alarms_per_replay_hour": 0.0,
+          "mean_window_detection_delay_s": 0.72,
+          "duration_uncertainty_note": "Estimated from 48.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+        },
+        "test_fp32": {
+          "auroc": 0.9693,
+          "auprc": 0.9493,
+          "threshold": 0.08955,
+          "event_recall": 1.0,
+          "event_recall_count": "24/24",
+          "per_kind_recall": {
+            "spike": "6/6",
+            "drift": "6/6",
+            "flatline": "6/6",
+            "pattern_shift": "6/6"
+          },
+          "normal_fpr": 0.0,
+          "false_alarm_windows": "0/564",
+          "normal_replay_duration_s": 96.0,
+          "false_alarms_per_replay_hour": 0.0,
+          "mean_window_detection_delay_s": 0.767,
+          "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+        }
+      },
+      {
+        "seed": 202,
+        "steps": 350,
+        "train_s": 10.067,
+        "param_count": 96131,
+        "val": {
+          "auroc": 0.9825,
+          "auprc": 0.9651,
+          "threshold": 0.09151,
+          "event_recall": 1.0,
+          "event_recall_count": "12/12",
+          "per_kind_recall": {
+            "spike": "3/3",
+            "drift": "3/3",
+            "flatline": "3/3",
+            "pattern_shift": "3/3"
+          },
+          "normal_fpr": 0.0,
+          "false_alarm_windows": "0/282",
+          "normal_replay_duration_s": 48.0,
+          "false_alarms_per_replay_hour": 0.0,
+          "mean_window_detection_delay_s": 0.707,
+          "duration_uncertainty_note": "Estimated from 48.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+        },
+        "test_fp32": {
+          "auroc": 0.9838,
+          "auprc": 0.9571,
+          "threshold": 0.09151,
+          "event_recall": 1.0,
+          "event_recall_count": "24/24",
+          "per_kind_recall": {
+            "spike": "6/6",
+            "drift": "6/6",
+            "flatline": "6/6",
+            "pattern_shift": "6/6"
+          },
+          "normal_fpr": 0.0,
+          "false_alarm_windows": "0/564",
+          "normal_replay_duration_s": 96.0,
+          "false_alarms_per_replay_hour": 0.0,
+          "mean_window_detection_delay_s": 0.747,
+          "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+        }
+      },
+      {
+        "seed": 303,
+        "steps": 350,
+        "train_s": 12.99,
+        "param_count": 96131,
+        "val": {
+          "auroc": 0.9768,
+          "auprc": 0.96,
+          "threshold": 0.10112,
+          "event_recall": 1.0,
+          "event_recall_count": "12/12",
+          "per_kind_recall": {
+            "spike": "3/3",
+            "drift": "3/3",
+            "flatline": "3/3",
+            "pattern_shift": "3/3"
+          },
+          "normal_fpr": 0.0,
+          "false_alarm_windows": "0/282",
+          "normal_replay_duration_s": 48.0,
+          "false_alarms_per_replay_hour": 0.0,
+          "mean_window_detection_delay_s": 0.773,
+          "duration_uncertainty_note": "Estimated from 48.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+        },
+        "test_fp32": {
+          "auroc": 0.9627,
+          "auprc": 0.9384,
+          "threshold": 0.10112,
+          "event_recall": 1.0,
+          "event_recall_count": "24/24",
+          "per_kind_recall": {
+            "spike": "6/6",
+            "drift": "6/6",
+            "flatline": "6/6",
+            "pattern_shift": "6/6"
+          },
+          "normal_fpr": 0.0,
+          "false_alarm_windows": "0/564",
+          "normal_replay_duration_s": 96.0,
+          "false_alarms_per_replay_hour": 0.0,
+          "mean_window_detection_delay_s": 0.773,
+          "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+        }
+      }
+    ],
+    "loomnano_quantized": {
+      "int4": {
+        "blob_bytes": 56164,
+        "sha256": "fef22924e82cd93998dbbcba0a925b2f1a72d08faa7ec0b8674ed6444a41b110",
+        "calibrated_threshold": 0.09717,
+        "py_vs_c_parity_diffs": 0,
+        "test_host_c": {
+          "auroc": 0.9643,
+          "auprc": 0.9471,
+          "threshold": 0.09717,
+          "event_recall": 1.0,
+          "event_recall_count": "24/24",
+          "per_kind_recall": {
+            "spike": "6/6",
+            "drift": "6/6",
+            "flatline": "6/6",
+            "pattern_shift": "6/6"
+          },
+          "normal_fpr": 0.0,
+          "false_alarm_windows": "0/564",
+          "normal_replay_duration_s": 96.0,
+          "false_alarms_per_replay_hour": 0.0,
+          "mean_window_detection_delay_s": 0.773,
+          "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+        },
+        "max_sat_clamps": 4
+      },
+      "int8": {
+        "blob_bytes": 103780,
+        "sha256": "7e435168990fb84857b523782f7fe4dd1b9ec8ea20dd6638c654f06204e8145d",
+        "calibrated_threshold": 0.09048,
+        "py_vs_c_parity_diffs": 0,
+        "test_host_c": {
+          "auroc": 0.9665,
+          "auprc": 0.9479,
+          "threshold": 0.09048,
+          "event_recall": 1.0,
+          "event_recall_count": "24/24",
+          "per_kind_recall": {
+            "spike": "6/6",
+            "drift": "6/6",
+            "flatline": "6/6",
+            "pattern_shift": "6/6"
+          },
+          "normal_fpr": 0.0,
+          "false_alarm_windows": "0/564",
+          "normal_replay_duration_s": 96.0,
+          "false_alarms_per_replay_hour": 0.0,
+          "mean_window_detection_delay_s": 0.773,
+          "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+        },
+        "max_sat_clamps": 4
+      }
+    },
+    "baselines": {
+      "mad_stat_threshold": {
+        "auroc": 0.6245,
+        "auprc": 0.5583,
+        "threshold": 2.14548,
+        "event_recall": 0.5417,
+        "event_recall_count": "13/24",
+        "per_kind_recall": {
+          "spike": "6/6",
+          "drift": "6/6",
+          "flatline": "0/6",
+          "pattern_shift": "1/6"
+        },
+        "normal_fpr": 0.0,
+        "false_alarm_windows": "0/564",
+        "normal_replay_duration_s": 96.0,
+        "false_alarms_per_replay_hour": 0.0,
+        "mean_window_detection_delay_s": 0.726,
+        "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+      },
+      "ewma_cusum": {
+        "auroc": 0.7306,
+        "auprc": 0.5773,
+        "threshold": 2.44462,
+        "event_recall": 0.75,
+        "event_recall_count": "18/24",
+        "per_kind_recall": {
+          "spike": "6/6",
+          "drift": "6/6",
+          "flatline": "6/6",
+          "pattern_shift": "0/6"
+        },
+        "normal_fpr": 0.0,
+        "false_alarm_windows": "0/564",
+        "normal_replay_duration_s": 96.0,
+        "false_alarms_per_replay_hour": 0.0,
+        "mean_window_detection_delay_s": 1.156,
+        "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+      },
+      "compact_gru": {
+        "param_count": 115587,
+        "train_s": 14.486,
+        "test": {
+          "auroc": 0.936,
+          "auprc": 0.8967,
+          "threshold": 0.10305,
+          "event_recall": 0.9167,
+          "event_recall_count": "22/24",
+          "per_kind_recall": {
+            "spike": "6/6",
+            "drift": "6/6",
+            "flatline": "4/6",
+            "pattern_shift": "6/6"
+          },
+          "normal_fpr": 0.0018,
+          "false_alarm_windows": "1/564",
+          "normal_replay_duration_s": 96.0,
+          "false_alarms_per_replay_hour": 37.5,
+          "mean_window_detection_delay_s": 0.778,
+          "duration_uncertainty_note": "Estimated from 96.0s of synthetic normal bench replay; not a multi-hour field reliability guarantee."
+        }
+      }
+    }
+  },
+  "gesture": {
+    "example": "C_gesture_controller",
+    "dataset_meta": {
+      "seed": 202603,
+      "provenance": "SYNTHETIC_PERSONALIZED_IMU_BENCHMARK",
+      "generalization_scope": "personalized_heldout_sessions",
+      "sample_rate_hz": 50.0,
+      "window_len": 32,
+      "stride": 8,
+      "in_dim": 3,
+      "classes": [
+        "NO_GESTURE",
+        "SHAKE",
+        "DOUBLE_TAP",
+        "TILT_LEFT",
+        "TILT_RIGHT"
+      ],
+      "norm_mean": [
+        0.011593564413487911,
+        0.011658157221972942,
+        0.9058577418327332
+      ],
+      "norm_std": [
+        0.4510413110256195,
+        0.1682148277759552,
+        0.39130839705467224
+      ],
+      "train_windows": 2280,
+      "val_windows": 432,
+      "test_windows": 900,
+      "test_known_windows": 750,
+      "test_unknown_windows": 150,
+      "npz_sha256": "c4acb47d36371e1c0ba3b544c48a3ab17a9d1b8d4e43d80ee1840754ea736656"
+    },
+    "selected_seed": 101,
+    "selected_margin": 0.0,
+    "param_count": 96261,
+    "loomnano_seeds": [
+      {
+        "seed": 101,
+        "steps": 900,
+        "train_s": 23.036,
+        "param_count": 96261,
+        "margin": 0.0,
+        "val": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "unknown_rejection_rate": 1.0,
+          "unknown_rejected_count": "72/72",
+          "false_triggers": "0/144",
+          "false_triggers_per_replay_hour": 0.0,
+          "confusion_matrix": [
+            [
+              72,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              72,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              72,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              72,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              72
+            ]
+          ],
+          "classes": [
+            "NO_GESTURE",
+            "SHAKE",
+            "DOUBLE_TAP",
+            "TILT_LEFT",
+            "TILT_RIGHT"
+          ]
+        },
+        "test_fp32": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "unknown_rejection_rate": 1.0,
+          "unknown_rejected_count": "150/150",
+          "false_triggers": "0/300",
+          "false_triggers_per_replay_hour": 0.0,
+          "confusion_matrix": [
+            [
+              150,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              150,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              150,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              150,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              150
+            ]
+          ],
+          "classes": [
+            "NO_GESTURE",
+            "SHAKE",
+            "DOUBLE_TAP",
+            "TILT_LEFT",
+            "TILT_RIGHT"
+          ]
+        }
+      },
+      {
+        "seed": 202,
+        "steps": 900,
+        "train_s": 22.122,
+        "param_count": 96261,
+        "margin": 0.0,
+        "val": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "unknown_rejection_rate": 1.0,
+          "unknown_rejected_count": "72/72",
+          "false_triggers": "0/144",
+          "false_triggers_per_replay_hour": 0.0,
+          "confusion_matrix": [
+            [
+              72,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              72,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              72,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              72,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              72
+            ]
+          ],
+          "classes": [
+            "NO_GESTURE",
+            "SHAKE",
+            "DOUBLE_TAP",
+            "TILT_LEFT",
+            "TILT_RIGHT"
+          ]
+        },
+        "test_fp32": {
+          "macro_f1": 0.9987,
+          "accuracy": 0.9987,
+          "unknown_rejection_rate": 1.0,
+          "unknown_rejected_count": "150/150",
+          "false_triggers": "1/300",
+          "false_triggers_per_replay_hour": 75.0,
+          "confusion_matrix": [
+            [
+              149,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              150,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              150,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              150,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              150
+            ]
+          ],
+          "classes": [
+            "NO_GESTURE",
+            "SHAKE",
+            "DOUBLE_TAP",
+            "TILT_LEFT",
+            "TILT_RIGHT"
+          ]
+        }
+      },
+      {
+        "seed": 303,
+        "steps": 900,
+        "train_s": 22.613,
+        "param_count": 96261,
+        "margin": 0.0,
+        "val": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "unknown_rejection_rate": 1.0,
+          "unknown_rejected_count": "72/72",
+          "false_triggers": "0/144",
+          "false_triggers_per_replay_hour": 0.0,
+          "confusion_matrix": [
+            [
+              72,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              72,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              72,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              72,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              72
+            ]
+          ],
+          "classes": [
+            "NO_GESTURE",
+            "SHAKE",
+            "DOUBLE_TAP",
+            "TILT_LEFT",
+            "TILT_RIGHT"
+          ]
+        },
+        "test_fp32": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "unknown_rejection_rate": 1.0,
+          "unknown_rejected_count": "150/150",
+          "false_triggers": "0/300",
+          "false_triggers_per_replay_hour": 0.0,
+          "confusion_matrix": [
+            [
+              150,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              150,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              150,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              150,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              150
+            ]
+          ],
+          "classes": [
+            "NO_GESTURE",
+            "SHAKE",
+            "DOUBLE_TAP",
+            "TILT_LEFT",
+            "TILT_RIGHT"
+          ]
+        }
+      }
+    ],
+    "loomnano_quantized": {
+      "int4": {
+        "blob_bytes": 56428,
+        "sha256": "7204522ac2475187792204edfac0918b733e49dd3d7bed65aafcd1d6dae9ae27",
+        "py_vs_c_parity_diffs": 0,
+        "test_host_c": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "unknown_rejection_rate": 1.0,
+          "unknown_rejected_count": "150/150",
+          "false_triggers": "0/300",
+          "false_triggers_per_replay_hour": 0.0,
+          "confusion_matrix": [
+            [
+              150,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              150,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              150,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              150,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              150
+            ]
+          ],
+          "classes": [
+            "NO_GESTURE",
+            "SHAKE",
+            "DOUBLE_TAP",
+            "TILT_LEFT",
+            "TILT_RIGHT"
+          ]
+        },
+        "max_sat_clamps": 0
+      },
+      "int8": {
+        "blob_bytes": 104044,
+        "sha256": "1e255d75d2087e0e73886aeec39bed2a22375754279958ccfe22b32f629298c6",
+        "py_vs_c_parity_diffs": 0,
+        "test_host_c": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "unknown_rejection_rate": 1.0,
+          "unknown_rejected_count": "150/150",
+          "false_triggers": "0/300",
+          "false_triggers_per_replay_hour": 0.0,
+          "confusion_matrix": [
+            [
+              150,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              150,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              150,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              150,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              150
+            ]
+          ],
+          "classes": [
+            "NO_GESTURE",
+            "SHAKE",
+            "DOUBLE_TAP",
+            "TILT_LEFT",
+            "TILT_RIGHT"
+          ]
+        },
+        "max_sat_clamps": 0
+      }
+    },
+    "baselines": {
+      "threshold_rules": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "unknown_rejection_rate": 1.0,
+        "unknown_rejected_count": "150/150",
+        "false_triggers": "0/300",
+        "false_triggers_per_replay_hour": 0.0,
+        "confusion_matrix": [
+          [
+            150,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            150
+          ]
+        ],
+        "classes": [
+          "NO_GESTURE",
+          "SHAKE",
+          "DOUBLE_TAP",
+          "TILT_LEFT",
+          "TILT_RIGHT"
+        ]
+      },
+      "random_forest_18feat": {
+        "train_s": 0.859,
+        "test": {
+          "macro_f1": 0.9987,
+          "accuracy": 0.9987,
+          "unknown_rejection_rate": 1.0,
+          "unknown_rejected_count": "150/150",
+          "false_triggers": "0/300",
+          "false_triggers_per_replay_hour": 0.0,
+          "confusion_matrix": [
+            [
+              150,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              150,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              149,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              150,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              150
+            ]
+          ],
+          "classes": [
+            "NO_GESTURE",
+            "SHAKE",
+            "DOUBLE_TAP",
+            "TILT_LEFT",
+            "TILT_RIGHT"
+          ]
+        }
+      },
+      "compact_1d_cnn": {
+        "param_count": 75941,
+        "train_s": 6.787,
+        "test": {
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "unknown_rejection_rate": 1.0,
+          "unknown_rejected_count": "150/150",
+          "false_triggers": "0/300",
+          "false_triggers_per_replay_hour": 0.0,
+          "confusion_matrix": [
+            [
+              150,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              150,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              150,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              150,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              150
+            ]
+          ],
+          "classes": [
+            "NO_GESTURE",
+            "SHAKE",
+            "DOUBLE_TAP",
+            "TILT_LEFT",
+            "TILT_RIGHT"
+          ]
+        }
+      }
+    },
+    "user_modification_add_wave_class": {
+      "classes": [
+        "NO_GESTURE",
+        "SHAKE",
+        "DOUBLE_TAP",
+        "TILT_LEFT",
+        "TILT_RIGHT",
+        "WAVE"
+      ],
+      "param_count": 96326,
+      "blob_bytes": 56560,
+      "blob_sha256": "b0120c0a58852506f36ab6e3d0ccc471f609347c1e3a6435c5a23eec6fc38def",
+      "end_to_end_retrain_export_s": 37.699,
+      "test_fp32": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "unknown_rejection_rate": 1.0,
+        "unknown_rejected_count": "150/150",
+        "false_triggers": "0/300",
+        "false_triggers_per_replay_hour": 0.0,
+        "confusion_matrix": [
+          [
+            150,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            150
+          ]
+        ],
+        "classes": [
+          "NO_GESTURE",
+          "SHAKE",
+          "DOUBLE_TAP",
+          "TILT_LEFT",
+          "TILT_RIGHT",
+          "WAVE"
+        ]
+      },
+      "test_int4_host_c": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "unknown_rejection_rate": 1.0,
+        "unknown_rejected_count": "150/150",
+        "false_triggers": "0/300",
+        "false_triggers_per_replay_hour": 0.0,
+        "confusion_matrix": [
+          [
+            150,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            150
+          ]
+        ],
+        "classes": [
+          "NO_GESTURE",
+          "SHAKE",
+          "DOUBLE_TAP",
+          "TILT_LEFT",
+          "TILT_RIGHT",
+          "WAVE"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "seed": 202602,
+  "provenance": "SYNTHETIC_TABLETOP_BENCHMARK",
+  "sample_rate_hz": 50.0,
+  "window_len": 32,
+  "stride": 8,
+  "in_dim": 3,
+  "anomaly_types": [
+    "spike",
+    "drift",
+    "flatline",
+    "pattern_shift"
+  ],
+  "norm_mean": [
+    0.01988881081342697,
+    0.02350439876317978,
+    0.9967866539955139
+  ],
+  "norm_std": [
+    0.1951582133769989,
+    0.15675729513168335,
+    0.09343791007995605
+  ],
+  "train_windows": 846,
+  "val_sessions": 18,
+  "test_sessions": 36,
+  "test_normal_duration_s": 96.0,
+  "npz_sha256": "60962244a49b03354bd64a8ec094cea01a2d917b2fdfbcdc0094df22e13c9f69"
+}

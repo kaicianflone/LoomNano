@@ -1,0 +1,14 @@
+{
+  "audit": {
+    "staged_file_count": 92,
+    "lnem_models_crc_verified": 7,
+    "uf2_binaries_leak_verified": 4,
+    "leak_count": 0,
+    "missing_spdx_count": 0,
+    "manifest_sha256": "408ffb801bd2611a60587813a811427f9c49cb868aa37532f2bce185ebcc5028"
+  },
+  "clean_room_tests": {
+    "c_asan_ubsan_selftest": "PASS",
+    "pytest_output": "........                                                                 [100%]\n8 passed in 1.86s"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "seed": 202603,
+  "provenance": "SYNTHETIC_PERSONALIZED_IMU_BENCHMARK",
+  "generalization_scope": "personalized_heldout_sessions",
+  "sample_rate_hz": 50.0,
+  "window_len": 32,
+  "stride": 8,
+  "in_dim": 3,
+  "classes": [
+    "NO_GESTURE",
+    "SHAKE",
+    "DOUBLE_TAP",
+    "TILT_LEFT",
+    "TILT_RIGHT"
+  ],
+  "norm_mean": [
+    0.011593564413487911,
+    0.011658157221972942,
+    0.9058577418327332
+  ],
+  "norm_std": [
+    0.4510413110256195,
+    0.1682148277759552,
+    0.39130839705467224
+  ],
+  "train_windows": 2280,
+  "val_windows": 432,
+  "test_windows": 900,
+  "test_known_windows": 750,
+  "test_unknown_windows": 150,
+  "npz_sha256": "c4acb47d36371e1c0ba3b544c48a3ab17a9d1b8d4e43d80ee1840754ea736656"
+}

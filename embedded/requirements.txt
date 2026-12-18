@@ -1,0 +1,9 @@
+# Reproducible Python 3.12 environment for LoomNano Embedded Starter Kit
+torch>=2.6.0,<2.7
+numpy>=1.26,<3
+scipy>=1.13,<2
+scikit-learn>=1.5,<2
+safetensors>=0.5,<1
+pyserial>=3.5,<4
+pytest>=8.0,<10
+matplotlib>=3.8,<4

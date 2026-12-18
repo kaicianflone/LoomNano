@@ -1,0 +1,802 @@
+{
+  "example": "C_gesture_controller",
+  "dataset_meta": {
+    "seed": 202603,
+    "provenance": "SYNTHETIC_PERSONALIZED_IMU_BENCHMARK",
+    "generalization_scope": "personalized_heldout_sessions",
+    "sample_rate_hz": 50.0,
+    "window_len": 32,
+    "stride": 8,
+    "in_dim": 3,
+    "classes": [
+      "NO_GESTURE",
+      "SHAKE",
+      "DOUBLE_TAP",
+      "TILT_LEFT",
+      "TILT_RIGHT"
+    ],
+    "norm_mean": [
+      0.011593564413487911,
+      0.011658157221972942,
+      0.9058577418327332
+    ],
+    "norm_std": [
+      0.4510413110256195,
+      0.1682148277759552,
+      0.39130839705467224
+    ],
+    "train_windows": 2280,
+    "val_windows": 432,
+    "test_windows": 900,
+    "test_known_windows": 750,
+    "test_unknown_windows": 150,
+    "npz_sha256": "c4acb47d36371e1c0ba3b544c48a3ab17a9d1b8d4e43d80ee1840754ea736656"
+  },
+  "selected_seed": 101,
+  "selected_margin": 0.0,
+  "param_count": 96261,
+  "loomnano_seeds": [
+    {
+      "seed": 101,
+      "steps": 900,
+      "train_s": 23.036,
+      "param_count": 96261,
+      "margin": 0.0,
+      "val": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "unknown_rejection_rate": 1.0,
+        "unknown_rejected_count": "72/72",
+        "false_triggers": "0/144",
+        "false_triggers_per_replay_hour": 0.0,
+        "confusion_matrix": [
+          [
+            72,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            72,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            72,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            72,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            72
+          ]
+        ],
+        "classes": [
+          "NO_GESTURE",
+          "SHAKE",
+          "DOUBLE_TAP",
+          "TILT_LEFT",
+          "TILT_RIGHT"
+        ]
+      },
+      "test_fp32": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "unknown_rejection_rate": 1.0,
+        "unknown_rejected_count": "150/150",
+        "false_triggers": "0/300",
+        "false_triggers_per_replay_hour": 0.0,
+        "confusion_matrix": [
+          [
+            150,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            150
+          ]
+        ],
+        "classes": [
+          "NO_GESTURE",
+          "SHAKE",
+          "DOUBLE_TAP",
+          "TILT_LEFT",
+          "TILT_RIGHT"
+        ]
+      }
+    },
+    {
+      "seed": 202,
+      "steps": 900,
+      "train_s": 22.122,
+      "param_count": 96261,
+      "margin": 0.0,
+      "val": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "unknown_rejection_rate": 1.0,
+        "unknown_rejected_count": "72/72",
+        "false_triggers": "0/144",
+        "false_triggers_per_replay_hour": 0.0,
+        "confusion_matrix": [
+          [
+            72,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            72,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            72,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            72,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            72
+          ]
+        ],
+        "classes": [
+          "NO_GESTURE",
+          "SHAKE",
+          "DOUBLE_TAP",
+          "TILT_LEFT",
+          "TILT_RIGHT"
+        ]
+      },
+      "test_fp32": {
+        "macro_f1": 0.9987,
+        "accuracy": 0.9987,
+        "unknown_rejection_rate": 1.0,
+        "unknown_rejected_count": "150/150",
+        "false_triggers": "1/300",
+        "false_triggers_per_replay_hour": 75.0,
+        "confusion_matrix": [
+          [
+            149,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            150
+          ]
+        ],
+        "classes": [
+          "NO_GESTURE",
+          "SHAKE",
+          "DOUBLE_TAP",
+          "TILT_LEFT",
+          "TILT_RIGHT"
+        ]
+      }
+    },
+    {
+      "seed": 303,
+      "steps": 900,
+      "train_s": 22.613,
+      "param_count": 96261,
+      "margin": 0.0,
+      "val": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "unknown_rejection_rate": 1.0,
+        "unknown_rejected_count": "72/72",
+        "false_triggers": "0/144",
+        "false_triggers_per_replay_hour": 0.0,
+        "confusion_matrix": [
+          [
+            72,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            72,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            72,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            72,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            72
+          ]
+        ],
+        "classes": [
+          "NO_GESTURE",
+          "SHAKE",
+          "DOUBLE_TAP",
+          "TILT_LEFT",
+          "TILT_RIGHT"
+        ]
+      },
+      "test_fp32": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "unknown_rejection_rate": 1.0,
+        "unknown_rejected_count": "150/150",
+        "false_triggers": "0/300",
+        "false_triggers_per_replay_hour": 0.0,
+        "confusion_matrix": [
+          [
+            150,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            150
+          ]
+        ],
+        "classes": [
+          "NO_GESTURE",
+          "SHAKE",
+          "DOUBLE_TAP",
+          "TILT_LEFT",
+          "TILT_RIGHT"
+        ]
+      }
+    }
+  ],
+  "loomnano_quantized": {
+    "int4": {
+      "blob_bytes": 56428,
+      "sha256": "7204522ac2475187792204edfac0918b733e49dd3d7bed65aafcd1d6dae9ae27",
+      "py_vs_c_parity_diffs": 0,
+      "test_host_c": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "unknown_rejection_rate": 1.0,
+        "unknown_rejected_count": "150/150",
+        "false_triggers": "0/300",
+        "false_triggers_per_replay_hour": 0.0,
+        "confusion_matrix": [
+          [
+            150,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            150
+          ]
+        ],
+        "classes": [
+          "NO_GESTURE",
+          "SHAKE",
+          "DOUBLE_TAP",
+          "TILT_LEFT",
+          "TILT_RIGHT"
+        ]
+      },
+      "max_sat_clamps": 0
+    },
+    "int8": {
+      "blob_bytes": 104044,
+      "sha256": "1e255d75d2087e0e73886aeec39bed2a22375754279958ccfe22b32f629298c6",
+      "py_vs_c_parity_diffs": 0,
+      "test_host_c": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "unknown_rejection_rate": 1.0,
+        "unknown_rejected_count": "150/150",
+        "false_triggers": "0/300",
+        "false_triggers_per_replay_hour": 0.0,
+        "confusion_matrix": [
+          [
+            150,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            150
+          ]
+        ],
+        "classes": [
+          "NO_GESTURE",
+          "SHAKE",
+          "DOUBLE_TAP",
+          "TILT_LEFT",
+          "TILT_RIGHT"
+        ]
+      },
+      "max_sat_clamps": 0
+    }
+  },
+  "baselines": {
+    "threshold_rules": {
+      "macro_f1": 1.0,
+      "accuracy": 1.0,
+      "unknown_rejection_rate": 1.0,
+      "unknown_rejected_count": "150/150",
+      "false_triggers": "0/300",
+      "false_triggers_per_replay_hour": 0.0,
+      "confusion_matrix": [
+        [
+          150,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          150,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          150,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          150,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          150
+        ]
+      ],
+      "classes": [
+        "NO_GESTURE",
+        "SHAKE",
+        "DOUBLE_TAP",
+        "TILT_LEFT",
+        "TILT_RIGHT"
+      ]
+    },
+    "random_forest_18feat": {
+      "train_s": 0.859,
+      "test": {
+        "macro_f1": 0.9987,
+        "accuracy": 0.9987,
+        "unknown_rejection_rate": 1.0,
+        "unknown_rejected_count": "150/150",
+        "false_triggers": "0/300",
+        "false_triggers_per_replay_hour": 0.0,
+        "confusion_matrix": [
+          [
+            150,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            149,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            150
+          ]
+        ],
+        "classes": [
+          "NO_GESTURE",
+          "SHAKE",
+          "DOUBLE_TAP",
+          "TILT_LEFT",
+          "TILT_RIGHT"
+        ]
+      }
+    },
+    "compact_1d_cnn": {
+      "param_count": 75941,
+      "train_s": 6.787,
+      "test": {
+        "macro_f1": 1.0,
+        "accuracy": 1.0,
+        "unknown_rejection_rate": 1.0,
+        "unknown_rejected_count": "150/150",
+        "false_triggers": "0/300",
+        "false_triggers_per_replay_hour": 0.0,
+        "confusion_matrix": [
+          [
+            150,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            150,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            150,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            150
+          ]
+        ],
+        "classes": [
+          "NO_GESTURE",
+          "SHAKE",
+          "DOUBLE_TAP",
+          "TILT_LEFT",
+          "TILT_RIGHT"
+        ]
+      }
+    }
+  },
+  "user_modification_add_wave_class": {
+    "classes": [
+      "NO_GESTURE",
+      "SHAKE",
+      "DOUBLE_TAP",
+      "TILT_LEFT",
+      "TILT_RIGHT",
+      "WAVE"
+    ],
+    "param_count": 96326,
+    "blob_bytes": 56560,
+    "blob_sha256": "b0120c0a58852506f36ab6e3d0ccc471f609347c1e3a6435c5a23eec6fc38def",
+    "end_to_end_retrain_export_s": 37.699,
+    "test_fp32": {
+      "macro_f1": 1.0,
+      "accuracy": 1.0,
+      "unknown_rejection_rate": 1.0,
+      "unknown_rejected_count": "150/150",
+      "false_triggers": "0/300",
+      "false_triggers_per_replay_hour": 0.0,
+      "confusion_matrix": [
+        [
+          150,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          150,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          150,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          150,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          150,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          150
+        ]
+      ],
+      "classes": [
+        "NO_GESTURE",
+        "SHAKE",
+        "DOUBLE_TAP",
+        "TILT_LEFT",
+        "TILT_RIGHT",
+        "WAVE"
+      ]
+    },
+    "test_int4_host_c": {
+      "macro_f1": 1.0,
+      "accuracy": 1.0,
+      "unknown_rejection_rate": 1.0,
+      "unknown_rejected_count": "150/150",
+      "false_triggers": "0/300",
+      "false_triggers_per_replay_hour": 0.0,
+      "confusion_matrix": [
+        [
+          150,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          150,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          150,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          150,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          150,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          150
+        ]
+      ],
+      "classes": [
+        "NO_GESTURE",
+        "SHAKE",
+        "DOUBLE_TAP",
+        "TILT_LEFT",
+        "TILT_RIGHT",
+        "WAVE"
+      ]
+    }
+  }
+}

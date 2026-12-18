@@ -2,7 +2,7 @@
 
 LoomNano is a set of three tiny, open-source transformers to run, train and take apart at home. All three use the Llama architecture and were trained from scratch. The smallest works with digits in a browser. The other two learned to predict text from Sherlock Holmes stories, one character at a time.
 
-[Website](https://loomnano.kaicianflone.com/) · [Download the offline demo (ZIP, 42 MB)](https://github.com/kaicianflone/LoomNano/archive/refs/heads/main.zip) · [Start tinkering](#start-tinkering) · [Benchmarks](#benchmarks) · [Downloads](#downloads) · [Who it helps](#who-loomnano-can-help)
+[Website](https://loomnano.kaicianflone.com/) · [Download the offline demo (ZIP, 42 MB)](https://github.com/kaicianflone/LoomNano/archive/refs/heads/main.zip) · [Start tinkering](#start-tinkering) · [Benchmarks](#benchmarks) · [Downloads](#downloads) · [Embedded starter kit](#embedded-starter-kit-rp2350) · [Who it helps](#who-loomnano-can-help)
 
 ## What you can do with it
 
@@ -64,7 +64,7 @@ Run the adapted trainer directly. The standard 1M command runs a separate [book 
 
 **Run your own model.** The browser demo uses the bundled weights. To try a model trained at home, copy the entire `digits/model/` folder to a Linux board that supports the [required packages](./training/requirements.txt). Install the dependencies and run the [100K Python example](https://huggingface.co/kfrancesco1/LoomNano-100K) from that folder. Use `from_pretrained(".")` for both the tokenizer and the model.
 
-The release lists no verified boards. Microcontrollers and FPGAs need a separate port.
+For a bare-metal microcontroller port, see the **[Embedded starter kit (RP2350)](#embedded-starter-kit-rp2350)** below (verified on Pimoroni Tiny 2350). Other microcontrollers and FPGAs require a separate port.
 
 ## Benchmarks
 
@@ -122,6 +122,23 @@ All three models run on a CPU. Each ZIP includes FP32 weights in SafeTensors for
 
 Both text models continue short passages one character at a time. Neither is a chatbot.
 
+## Embedded starter kit (RP2350)
+
+The [`embedded/`](./embedded/README.md) starter kit adds a shared, zero-allocation Apache-2.0 C11 runtime (ARM Cortex-M33 SIMD + dual-core execution), a Python training and INT4/INT8 export workflow, and three ~100K-parameter reference projects benchmarked on a physical **Pimoroni Tiny 2350** (RP2350A, stock 150 MHz, 520 KB SRAM, 4 MB flash).
+
+| Example | Hardware evidence | Model (INT4) | 150 MHz p50 | 10-min stress | vs. Classical baseline |
+| --- | --- | --- | ---: | --- | --- |
+| [RGB Commands](./embedded/examples/rgb_commands/README.md) | Live onboard RGB LED | 101K · 65.9 KB | 60.6 ms | 9,080 cmds · 0 err | 98.85% vs 72.41% C grammar (3.03% vs 0% FAR) |
+| [Sensor Anomaly](./embedded/examples/sensor_anomaly/README.md) | Silicon USB replay | 96K · 56.2 KB | 104.0 ms | 5,772 wins · 0 err | 0.964 AUROC · 24/24 events vs 18/24 EWMA |
+| [Gesture Controller](./embedded/examples/gesture_controller/README.md) | Silicon USB replay + Android IMU bridge | 96K · 56.4 KB | 122.3 ms | 4,915 wins · 0 err | Rules tie on base 5; adds `+WAVE` in 37.7 s |
+
+- **Bit-exact parity & memory:** All 360 silicon replays matched the desktop fixed-point reference bit for bit (`0` heap allocations; all three INT4 models fit together in `328 KB` flash and `109 KB` SRAM with `>415 KB` free).
+- **Warm iteration speed:** About 28 seconds median (`26.9–30.8 s`) from data prep and 25-epoch CPU training through INT4 export, Pico SDK Ninja build, UF2 flash, and first verified decision on the board.
+- **Prebuilt UF2 binaries:** Stock-150 MHz `.uf2` images (`experimental OC disabled by default`), checksums, and verbatim third-party library notices (Raspberry Pi Pico SDK BSD-3-Clause, TinyUSB MIT, Newlib, GCC Runtime Library Exception) are in [`embedded/release/`](./embedded/release/README.md) and attached to [release v1.2.0](https://github.com/kaicianflone/LoomNano/releases/tag/v1.2.0).
+- **Hardware boundaries & safety:** RGB Commands drove the Tiny 2350 LED live; Sensor Anomaly and Gesture Controller ran on real RP2350 silicon over USB sensor replay (plus a zero-install Android USB accelerometer bridge); direct on-board I2C IMU bench capture remains pending an external breakout. Power draw is not measured. Educational developer kit only—not for safety-critical monitoring. Building quantized INT4/INT8 models for production CI pipelines with formal integer-overflow checks and zero-dependency C99 safety guards? See `lctverify.kaicianflone.com` *(coming soon)*.
+
+[Embedded Starter Kit overview](./embedded/README.md) · [Five-minute quickstart](./embedded/QUICKSTART.md) · [Hardware scorecard](./embedded/benchmarks/SCORECARD.md) · [Baseline comparison](./embedded/benchmarks/COMPARISON_REPORT.md)
+
 ## Who LoomNano can help
 
 - **Inference runtime and compiler developers** can run the same digit prompt through two implementations and compare the output one token at a time. Check the leading zero in `01134489` and where generation stops.
@@ -130,8 +147,8 @@ Both text models continue short passages one character at a time. Neither is a c
 - **Teachers and students** can open the digit demo offline, change one character in a prompt and follow the [training code](./training/data.py) to see how the examples were made.
 - **Anyone experimenting with character-level language models** can load the 1M and 10M checkpoints, give both the same opening line and compare the continuations without training a baseline first.
 
-[Full training guide](./training/README.md) · [Book sources](./training/sources.json) · [Credits and third-party terms](./training/README.md#license-and-acknowledgments)
+[Full training guide](./training/README.md) · [Embedded starter kit](./embedded/README.md) · [Book sources](./training/sources.json) · [Credits and third-party terms](./training/README.md#license-and-acknowledgments)
 
-Copyright 2026 Kai Cianflone.
+Copyright 2026 Kai Cianflone, to the extent of rights held. The source was prepared with AI assistance.
 
-The original code, models and demo are available under [Apache 2.0](./LICENSE).
+The original code, models and demo are available under [Apache 2.0](./LICENSE). Compiled RP2350 `.uf2` binaries additionally link third-party libraries documented in [`embedded/release/THIRD_PARTY_NOTICES.txt`](./embedded/release/THIRD_PARTY_NOTICES.txt).

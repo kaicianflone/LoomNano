@@ -1,0 +1,88 @@
+{
+  "recorded_utc": "2026-12-18T21:17:55Z",
+  "port": "COM9",
+  "reference_task": "Example B (Sensor Anomaly, 96,131 params, full 25-epoch training)",
+  "epochs_per_warm_iter": 25,
+  "train_device": "Host CPU (WSL PyTorch 2.6.0+cpu, 4 threads)",
+  "runs": [
+    {
+      "data_gen_s": 0.031,
+      "train_s": 16.683,
+      "validate_s": 0.118,
+      "quant_export_s": 0.036,
+      "firmware_build_s": 0.615,
+      "flash_s": 7.922,
+      "first_decision_s": 0.982,
+      "total_s": 30.829,
+      "first_decision_us": 104029.0,
+      "first_decision_errors": 0
+    },
+    {
+      "data_gen_s": 0.021,
+      "train_s": 13.792,
+      "validate_s": 0.09,
+      "quant_export_s": 0.036,
+      "firmware_build_s": 0.344,
+      "flash_s": 7.922,
+      "first_decision_s": 0.983,
+      "total_s": 26.949,
+      "first_decision_us": 104015.0,
+      "first_decision_errors": 0
+    },
+    {
+      "data_gen_s": 0.017,
+      "train_s": 14.988,
+      "validate_s": 0.149,
+      "quant_export_s": 0.038,
+      "firmware_build_s": 0.401,
+      "flash_s": 7.906,
+      "first_decision_s": 0.984,
+      "total_s": 27.86,
+      "first_decision_us": 103992.0,
+      "first_decision_errors": 0
+    }
+  ],
+  "summary": {
+    "data_gen_s": {
+      "median_s": 0.021,
+      "min_s": 0.017,
+      "max_s": 0.031
+    },
+    "train_s": {
+      "median_s": 14.988,
+      "min_s": 13.792,
+      "max_s": 16.683
+    },
+    "validate_s": {
+      "median_s": 0.118,
+      "min_s": 0.09,
+      "max_s": 0.149
+    },
+    "quant_export_s": {
+      "median_s": 0.036,
+      "min_s": 0.036,
+      "max_s": 0.038
+    },
+    "firmware_build_s": {
+      "median_s": 0.401,
+      "min_s": 0.344,
+      "max_s": 0.615
+    },
+    "flash_s": {
+      "median_s": 7.922,
+      "min_s": 7.906,
+      "max_s": 7.922
+    },
+    "first_decision_s": {
+      "median_s": 0.983,
+      "min_s": 0.982,
+      "max_s": 0.984
+    },
+    "total_s": {
+      "median_s": 27.86,
+      "min_s": 26.949,
+      "max_s": 30.829
+    }
+  },
+  "primary_bottleneck": "train_s"
+}

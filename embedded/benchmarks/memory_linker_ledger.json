@@ -1,0 +1,90 @@
+{
+  "loomnano_rgb_commands": {
+    "uf2_sha256": "6f50c31cb2df6d1b63d13286951cf6661b25e756bce1803c2ed885384a36f462",
+    "uf2_file_bytes": 629760,
+    "flash_payload_bytes": 314880,
+    "flash_pct_of_4mib": 7.51,
+    "sram_static_bytes": 100972,
+    "sram_pct_of_520kib": 18.96,
+    "sram_free_main_above_bss_bytes": 423316,
+    "core0_stack_region_bytes": 8192,
+    "core1_stack_region_bytes": 2048,
+    "symbols_hex": {
+      "__flash_binary_start": "0x10000000",
+      "__data_start__": "0x20000110",
+      "__bss_start__": "0x20004a6c",
+      "__bss_end__": "0x20018a6c",
+      "__HeapLimit": "0x20080000",
+      "__StackLimit": "0x20080000",
+      "__StackTop": "0x20082000",
+      "__StackOneBottom": "0x20080800",
+      "__StackOneTop": "0x20081000"
+    }
+  },
+  "loomnano_sensor_anomaly": {
+    "uf2_sha256": "0bcd15ced471507d5349e909909711c4dce642279c2aa39bf9509c7f7536129c",
+    "uf2_file_bytes": 585728,
+    "flash_payload_bytes": 292864,
+    "flash_pct_of_4mib": 6.98,
+    "sram_static_bytes": 101876,
+    "sram_pct_of_520kib": 19.13,
+    "sram_free_main_above_bss_bytes": 422412,
+    "core0_stack_region_bytes": 8192,
+    "core1_stack_region_bytes": 2048,
+    "symbols_hex": {
+      "__flash_binary_start": "0x10000000",
+      "__data_start__": "0x20000110",
+      "__bss_start__": "0x20004a64",
+      "__bss_end__": "0x20018df4",
+      "__HeapLimit": "0x20080000",
+      "__StackLimit": "0x20080000",
+      "__StackTop": "0x20082000",
+      "__StackOneBottom": "0x20080800",
+      "__StackOneTop": "0x20081000"
+    }
+  },
+  "loomnano_gesture_controller": {
+    "uf2_sha256": "b8c14fbc9374ad39f7bbfb9558075157328bbb050cb170aff06a20a87fcf5b15",
+    "uf2_file_bytes": 592384,
+    "flash_payload_bytes": 296192,
+    "flash_pct_of_4mib": 7.06,
+    "sram_static_bytes": 103136,
+    "sram_pct_of_520kib": 19.37,
+    "sram_free_main_above_bss_bytes": 421152,
+    "core0_stack_region_bytes": 8192,
+    "core1_stack_region_bytes": 2048,
+    "symbols_hex": {
+      "__flash_binary_start": "0x10000000",
+      "__data_start__": "0x20000110",
+      "__bss_start__": "0x20004a64",
+      "__bss_end__": "0x200192e0",
+      "__HeapLimit": "0x20080000",
+      "__StackLimit": "0x20080000",
+      "__StackTop": "0x20082000",
+      "__StackOneBottom": "0x20080800",
+      "__StackOneTop": "0x20081000"
+    }
+  },
+  "loomnano_starter_demo": {
+    "uf2_sha256": "0b85664e40d05462d5e4ef598355ab93103d45317c27ad94191e774774811792",
+    "uf2_file_bytes": 656384,
+    "flash_payload_bytes": 328192,
+    "flash_pct_of_4mib": 7.82,
+    "sram_static_bytes": 109088,
+    "sram_pct_of_520kib": 20.49,
+    "sram_free_main_above_bss_bytes": 415200,
+    "core0_stack_region_bytes": 8192,
+    "core1_stack_region_bytes": 2048,
+    "symbols_hex": {
+      "__flash_binary_start": "0x10000000",
+      "__data_start__": "0x20000110",
+      "__bss_start__": "0x20004a6c",
+      "__bss_end__": "0x2001aa20",
+      "__HeapLimit": "0x20080000",
+      "__StackLimit": "0x20080000",
+      "__StackTop": "0x20082000",
+      "__StackOneBottom": "0x20080800",
+      "__StackOneTop": "0x20081000"
+    }
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "example": "A_rgb_commands",
+  "dataset_sha256": "25916f456058af21f17f7a537a59655a3b7bf95a59bc4bf8762a973c1827f280",
+  "split_counts": {
+    "train": 3798,
+    "val": 720,
+    "test": 900,
+    "challenge": 120
+  },
+  "selected_seed": 202,
+  "selected_margin": 3.9,
+  "param_count": 100962,
+  "loomnano_seeds": [
+    {
+      "seed": 101,
+      "steps": 2100,
+      "train_s": 84.08,
+      "param_count": 100962,
+      "margin": 4.0,
+      "val": {
+        "supported_exact_match": 0.8117,
+        "supported_exact_count": "487/600",
+        "macro_f1": 0.8214,
+        "per_intent_f1": {
+          "POWER_OFF": 0.8462,
+          "POWER_ON": 0.7745,
+          "SET_COLOR": 0.8349,
+          "SET_BRIGHTNESS": 0.9516,
+          "SET_MODE": 0.9339,
+          "UNKNOWN": 0.5875
+        },
+        "unknown_rejection_rate": 0.7833,
+        "false_activation_rate": 0.2167,
+        "false_activation_count": "26/120",
+        "invalid_output_count": 0
+      },
+      "test_fp32": {
+        "supported_exact_match": 0.7213,
+        "supported_exact_count": "541/750",
+        "macro_f1": 0.7711,
+        "per_intent_f1": {
+          "POWER_OFF": 0.7069,
+          "POWER_ON": 0.6216,
+          "SET_COLOR": 0.8222,
+          "SET_BRIGHTNESS": 0.9772,
+          "SET_MODE": 0.9296,
+          "UNKNOWN": 0.5691
+        },
+        "unknown_rejection_rate": 0.92,
+        "false_activation_rate": 0.08,
+        "false_activation_count": "12/150",
+        "invalid_output_count": 0
+      },
+      "challenge_fp32": {
+        "supported_exact_match": 0.9195,
+        "supported_exact_count": "80/87",
+        "macro_f1": 0.9289,
+        "per_intent_f1": {
+          "POWER_OFF": 0.9655,
+          "POWER_ON": 0.9655,
+          "SET_COLOR": 0.9333,
+          "SET_BRIGHTNESS": 0.9143,
+          "SET_MODE": 0.9375,
+          "UNKNOWN": 0.8571
+        },
+        "unknown_rejection_rate": 0.9091,
+        "false_activation_rate": 0.0909,
+        "false_activation_count": "3/33",
+        "invalid_output_count": 0
+      }
+    },
+    {
+      "seed": 202,
+      "steps": 2100,
+      "train_s": 82.578,
+      "param_count": 100962,
+      "margin": 3.9,
+      "val": {
+        "supported_exact_match": 0.8917,
+        "supported_exact_count": "535/600",
+        "macro_f1": 0.8746,
+        "per_intent_f1": {
+          "POWER_OFF": 0.9041,
+          "POWER_ON": 0.8646,
+          "SET_COLOR": 0.8898,
+          "SET_BRIGHTNESS": 0.9831,
+          "SET_MODE": 0.917,
+          "UNKNOWN": 0.6891
+        },
+        "unknown_rejection_rate": 0.7667,
+        "false_activation_rate": 0.2333,
+        "false_activation_count": "28/120",
+        "invalid_output_count": 0
+      },
+      "test_fp32": {
+        "supported_exact_match": 0.8027,
+        "supported_exact_count": "602/750",
+        "macro_f1": 0.8333,
+        "per_intent_f1": {
+          "POWER_OFF": 0.69,
+          "POWER_ON": 0.855,
+          "SET_COLOR": 0.8698,
+          "SET_BRIGHTNESS": 0.9899,
+          "SET_MODE": 0.9286,
+          "UNKNOWN": 0.6667
+        },
+        "unknown_rejection_rate": 0.9267,
+        "false_activation_rate": 0.0733,
+        "false_activation_count": "11/150",
+        "invalid_output_count": 0
+      },
+      "challenge_fp32": {
+        "supported_exact_match": 0.9885,
+        "supported_exact_count": "86/87",
+        "macro_f1": 0.9847,
+        "per_intent_f1": {
+          "POWER_OFF": 0.9655,
+          "POWER_ON": 1.0,
+          "SET_COLOR": 1.0,
+          "SET_BRIGHTNESS": 0.973,
+          "SET_MODE": 1.0,
+          "UNKNOWN": 0.9697
+        },
+        "unknown_rejection_rate": 0.9697,
+        "false_activation_rate": 0.0303,
+        "false_activation_count": "1/33",
+        "invalid_output_count": 0
+      }
+    },
+    {
+      "seed": 303,
+      "steps": 2100,
+      "train_s": 107.135,
+      "param_count": 100962,
+      "margin": 3.8,
+      "val": {
+        "supported_exact_match": 0.8283,
+        "supported_exact_count": "497/600",
+        "macro_f1": 0.8551,
+        "per_intent_f1": {
+          "POWER_OFF": 0.806,
+          "POWER_ON": 0.8252,
+          "SET_COLOR": 0.913,
+          "SET_BRIGHTNESS": 0.9831,
+          "SET_MODE": 0.9344,
+          "UNKNOWN": 0.6687
+        },
+        "unknown_rejection_rate": 0.9,
+        "false_activation_rate": 0.1,
+        "false_activation_count": "12/120",
+        "invalid_output_count": 0
+      },
+      "test_fp32": {
+        "supported_exact_match": 0.728,
+        "supported_exact_count": "546/750",
+        "macro_f1": 0.7893,
+        "per_intent_f1": {
+          "POWER_OFF": 0.6457,
+          "POWER_ON": 0.7004,
+          "SET_COLOR": 0.8571,
+          "SET_BRIGHTNESS": 1.0,
+          "SET_MODE": 0.9021,
+          "UNKNOWN": 0.6304
+        },
+        "unknown_rejection_rate": 0.9667,
+        "false_activation_rate": 0.0333,
+        "false_activation_count": "5/150",
+        "invalid_output_count": 0
+      },
+      "challenge_fp32": {
+        "supported_exact_match": 0.9655,
+        "supported_exact_count": "84/87",
+        "macro_f1": 0.9633,
+        "per_intent_f1": {
+          "POWER_OFF": 0.9286,
+          "POWER_ON": 1.0,
+          "SET_COLOR": 0.9583,
+          "SET_BRIGHTNESS": 1.0,
+          "SET_MODE": 0.9677,
+          "UNKNOWN": 0.9254
+        },
+        "unknown_rejection_rate": 0.9394,
+        "false_activation_rate": 0.0606,
+        "false_activation_count": "2/33",
+        "invalid_output_count": 0
+      }
+    }
+  ],
+  "loomnano_quantized": {
+    "int4": {
+      "blob_bytes": 65864,
+      "sha256": "f890422711f1d352917c6a114d57dbe39e66773f43c54ff07b380ce17dbc456c",
+      "py_vs_c_parity_diffs": 0,
+      "test_host_c": {
+        "supported_exact_match": 0.8187,
+        "supported_exact_count": "614/750",
+        "macro_f1": 0.8486,
+        "per_intent_f1": {
+          "POWER_OFF": 0.75,
+          "POWER_ON": 0.8528,
+          "SET_COLOR": 0.881,
+          "SET_BRIGHTNESS": 0.9831,
+          "SET_MODE": 0.9399,
+          "UNKNOWN": 0.6847
+        },
+        "unknown_rejection_rate": 0.9267,
+        "false_activation_rate": 0.0733,
+        "false_activation_count": "11/150",
+        "invalid_output_count": 0
+      },
+      "challenge_host_c": {
+        "supported_exact_match": 0.9885,
+        "supported_exact_count": "86/87",
+        "macro_f1": 0.9869,
+        "per_intent_f1": {
+          "POWER_OFF": 1.0,
+          "POWER_ON": 1.0,
+          "SET_COLOR": 0.9787,
+          "SET_BRIGHTNESS": 0.973,
+          "SET_MODE": 1.0,
+          "UNKNOWN": 0.9697
+        },
+        "unknown_rejection_rate": 0.9697,
+        "false_activation_rate": 0.0303,
+        "false_activation_count": "1/33",
+        "invalid_output_count": 0
+      },
+      "max_sat_clamps": 0
+    },
+    "int8": {
+      "blob_bytes": 113480,
+      "sha256": "dc72e3d7f3b046d7480b9a2b8d2f450cace9d5d5fd87e925396532b6b1aeced0",
+      "py_vs_c_parity_diffs": 0,
+      "test_host_c": {
+        "supported_exact_match": 0.8013,
+        "supported_exact_count": "601/750",
+        "macro_f1": 0.8312,
+        "per_intent_f1": {
+          "POWER_OFF": 0.6842,
+          "POWER_ON": 0.855,
+          "SET_COLOR": 0.869,
+          "SET_BRIGHTNESS": 0.9866,
+          "SET_MODE": 0.9324,
+          "UNKNOWN": 0.6603
+        },
+        "unknown_rejection_rate": 0.92,
+        "false_activation_rate": 0.08,
+        "false_activation_count": "12/150",
+        "invalid_output_count": 0
+      },
+      "challenge_host_c": {
+        "supported_exact_match": 0.9885,
+        "supported_exact_count": "86/87",
+        "macro_f1": 0.9847,
+        "per_intent_f1": {
+          "POWER_OFF": 0.9655,
+          "POWER_ON": 1.0,
+          "SET_COLOR": 1.0,
+          "SET_BRIGHTNESS": 0.973,
+          "SET_MODE": 1.0,
+          "UNKNOWN": 0.9697
+        },
+        "unknown_rejection_rate": 0.9697,
+        "false_activation_rate": 0.0303,
+        "false_activation_count": "1/33",
+        "invalid_output_count": 0
+      },
+      "max_sat_clamps": 0
+    }
+  },
+  "baselines": {
+    "deterministic_grammar": {
+      "test": {
+        "supported_exact_match": 0.7853,
+        "supported_exact_count": "589/750",
+        "macro_f1": 0.8309,
+        "per_intent_f1": {
+          "POWER_OFF": 0.7603,
+          "POWER_ON": 0.6891,
+          "SET_COLOR": 0.9655,
+          "SET_BRIGHTNESS": 0.9865,
+          "SET_MODE": 0.9247,
+          "UNKNOWN": 0.6593
+        },
+        "unknown_rejection_rate": 1.0,
+        "false_activation_rate": 0.0,
+        "false_activation_count": "0/150",
+        "invalid_output_count": 0
+      },
+      "challenge": {
+        "supported_exact_match": 0.7241,
+        "supported_exact_count": "63/87",
+        "macro_f1": 0.8244,
+        "per_intent_f1": {
+          "POWER_OFF": 0.8462,
+          "POWER_ON": 0.9286,
+          "SET_COLOR": 0.6667,
+          "SET_BRIGHTNESS": 0.9714,
+          "SET_MODE": 0.8,
+          "UNKNOWN": 0.7333
+        },
+        "unknown_rejection_rate": 1.0,
+        "false_activation_rate": 0.0,
+        "false_activation_count": "0/33",
+        "invalid_output_count": 0
+      }
+    },
+    "tfidf_logreg": {
+      "train_s": 12.276,
+      "test": {
+        "supported_exact_match": 0.936,
+        "supported_exact_count": "702/750",
+        "macro_f1": 0.9253,
+        "per_intent_f1": {
+          "POWER_OFF": 0.9474,
+          "POWER_ON": 0.9933,
+          "SET_COLOR": 0.9533,
+          "SET_BRIGHTNESS": 0.9393,
+          "SET_MODE": 0.9324,
+          "UNKNOWN": 0.7864
+        },
+        "unknown_rejection_rate": 0.8467,
+        "false_activation_rate": 0.1533,
+        "false_activation_count": "23/150",
+        "invalid_output_count": 0
+      },
+      "challenge": {
+        "supported_exact_match": 0.931,
+        "supported_exact_count": "81/87",
+        "macro_f1": 0.9471,
+        "per_intent_f1": {
+          "POWER_OFF": 0.9655,
+          "POWER_ON": 1.0,
+          "SET_COLOR": 0.8837,
+          "SET_BRIGHTNESS": 0.9474,
+          "SET_MODE": 1.0,
+          "UNKNOWN": 0.8857
+        },
+        "unknown_rejection_rate": 0.9394,
+        "false_activation_rate": 0.0606,
+        "false_activation_count": "2/33",
+        "invalid_output_count": 0
+      }
+    },
+    "compact_1d_cnn": {
+      "param_count": 75010,
+      "train_s": 37.066,
+      "test": {
+        "supported_exact_match": 0.796,
+        "supported_exact_count": "597/750",
+        "macro_f1": 0.8303,
+        "per_intent_f1": {
+          "POWER_OFF": 0.8078,
+          "POWER_ON": 0.8561,
+          "SET_COLOR": 0.8393,
+          "SET_BRIGHTNESS": 0.9619,
+          "SET_MODE": 0.8889,
+          "UNKNOWN": 0.6275
+        },
+        "unknown_rejection_rate": 0.8533,
+        "false_activation_rate": 0.1467,
+        "false_activation_count": "22/150",
+        "invalid_output_count": 0
+      },
+      "challenge": {
+        "supported_exact_match": 0.9195,
+        "supported_exact_count": "80/87",
+        "macro_f1": 0.9549,
+        "per_intent_f1": {
+          "POWER_OFF": 1.0,
+          "POWER_ON": 1.0,
+          "SET_COLOR": 0.8936,
+          "SET_BRIGHTNESS": 0.9714,
+          "SET_MODE": 0.9655,
+          "UNKNOWN": 0.8986
+        },
+        "unknown_rejection_rate": 0.9394,
+        "false_activation_rate": 0.0606,
+        "false_activation_count": "2/33",
+        "invalid_output_count": 0
+      }
+    }
+  }
+}
